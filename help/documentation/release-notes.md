@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: e522ca835da67851faebe486165ba8f7fc850998
+source-git-commit: 13b7b57ec635aa7d353bb3efe5edab8e1ea53ae8
 workflow-type: tm+mt
-source-wordcount: '4702'
+source-wordcount: '5248'
 ht-degree: 1%
 ---
 
@@ -19,23 +19,56 @@ Cette page présente les dernières mises à jour, les nouvelles fonctionnalité
 
 Les fonctionnalités marquées **(Accès anticipé)** sont disponibles sur demande. Contactez votre équipe de compte ou l’ingénieur du succès client pour les activer pour votre organisation.
 
-## 9-12 Novembre 2026 {#november-9-12-2026}
+## 16-18 Novembre 2026 {#november-16-18-2026}
+
+### Nouvelles fonctionnalités
+
+- **Préparation des agents personnels (accès anticipé)** — Examinez le score de préparation de votre site, les résultats des tâches testées et les améliorations prioritaires pour les agents d’IA personnels lorsque les résultats sont disponibles.
+
+### Améliorations
+
+- **Exportation des correctifs déployés** — Exportez les correctifs de l’onglet **Déployé** au format CSV avec des dates de déploiement, y compris les noms de fichiers image et les URL pour les correctifs de texte de remplacement.
+- **Taux de conversion du trafic payant (accès anticipé)** — Consultez les taux de conversion Adobe Analytics par page dans le rapport Trafic payant et son exportation au format CSV lorsque les données de conversion sont disponibles pour la période sélectionnée.
+- **Informations d’évaluation** — Les cartes de mesures d’évaluation s’adaptent désormais aux écrans plus petits et expliquent que la mise à niveau débloque des informations supplémentaires sur l’accessibilité et l’intégrité du site.
+- **Connexion à Jira Cloud** — Les paramètres identifient désormais explicitement Jira Cloud dans la carte de connexion et l’action, clarifiant quel service Jira vous pouvez connecter.
+
+### Correctifs
+
+- Le Moniteur d’intégrité du site conserve désormais les résultats existants lorsqu’un audit est désactivé et utilise l’éligibilité d’audit cohérente pour les onglets scores et événements.
+- Les scores des catégories du Moniteur d’intégrité du site restent alignés sur les lignes de page, y compris lorsque certains scores sont manquants ou que les libellés sont renvoyés dans d’autres langues.
+- Les suggestions canoniques ne recommandent plus de modifier un mappage qui semble intentionnel sans expliquer le choix de la révision. Les conseils recommandent désormais les URL absolues plutôt que de les exiger.
+- Les correctifs de code d’accessibilité confirmés en direct affichent désormais **En direct** au lieu de **Prêt pour le correctif** et ne vous demandent plus de confirmer à nouveau le déploiement.
+- Le texte de remplacement **Détails** n’affiche plus les contrôles de sélection ou d’action en masse lorsque ni les correctifs automatiques ni la création de ticket Jira ne sont disponibles.
+- Le nombre de mosaïques de profils de site n’inclut plus le mot anglais « of » lorsqu’une autre langue est sélectionnée.
+
+## 9-15 Novembre 2026 {#november-9-15-2026}
 
 ### Nouvelles fonctionnalités
 
 - **Autres opportunités d’accessibilité (accès anticipé)** — Recherchez les problèmes d’accès au clavier, de langue et de titre de la page, de tableau de données, de média et de mouvement, d’espacement et de taille de la cible comme des opportunités d’accessibilité distinctes, chacune ayant sa propre page de détails.
+- **Trafic des agents personnels (accès anticipé)** — Vérifiez le trafic estimé des agents personnels d’IA, y compris l’activité quotidienne et les pages qu’ils demandent le plus, lorsque des mesures de trafic sont disponibles pour votre site.
 
 ### Améliorations
 
 - **Panneau d’élément de contrôle en amont** — La section **Élément** affiche désormais une miniature d’image ou un texte lisible au lieu d’un sélecteur CSS lorsqu’il le peut, et vous permet de copier le texte ou le sélecteur CSS de l’élément.
 - **Vérification HTTPS canonique de contrôle en amont** — L’audit canonique marque désormais une URL canonique qui utilise `http://` au lieu de `https://`, au lieu de marquer une URL canonique dont le protocole diffère de celui de la page.
 - **Hiérarchisation des correctifs Core Web Vitals** — L’onglet **Actuel** répertorie désormais les problèmes Core Web Vitals avec les correctifs de code les plus soigneusement testés en premier, afin que vous puissiez commencer par les correctifs les plus fiables.
+- **Conseils sur Core Web Vitals** — Les suggestions basées uniquement sur des conseils identifient désormais la mesure et le type de correctif affectés, ce qui facilite la compréhension des modifications recommandées lorsqu’aucun correctif de code n’est disponible.
+- **Liens internes rompus dans AEM Multi-Site Manager (accès anticipé)** — Lors du déploiement d’un correctif pour un lien interne rompu hérité vers l’auteur AEM, choisissez de corriger la page source ou la copie locale.
+- **Actions d’optimisation de l’agent personnel (accès anticipé)** — Les opportunités liées distinguent désormais les correctifs prêts à être déployés des correctifs de code qui doivent être examinés, et indiquent le nombre de correctifs prêts et déployés, le cas échéant.
+- **Exclusions des rapports d’accessibilité** — Les rapports identifient désormais le nombre de problèmes ignorés qu’ils excluent lorsque ces informations sont disponibles. Les messages Ignorer et Rétablir expliquent que les modifications s’appliquent au prochain rapport sur l’accessibilité.
+- **Rapports de trafic payant Adobe Analytics (accès anticipé)** — Basculez entre la surveillance réelle des utilisateurs et Adobe Analytics dans le rapport de trafic payant lorsque les données de trafic payant Adobe Analytics sont disponibles pour la période sélectionnée.
 
 ### Correctifs
 
 - Correction d’un problème qui pouvait masquer une opportunité des onglets **Actuel** et **Déployé**.
 - Le lien Instructions d’utilisation de l’IA dans la divulgation de l’IA s’ouvre désormais dans la langue sélectionnée.
 - Les annonces Nouveautés s’affichent désormais en chinois simplifié et traditionnel au lieu de l’anglais.
+- Correction d’un problème qui empêchait les utilisateurs dotés du rôle Suggestion automatique de modifier les suggestions de lien rompu, de texte secondaire et de métadonnées.
+- Core Web Vitals désactive désormais **Tout sélectionner** lorsqu’aucune suggestion ne peut être sélectionnée et explique pourquoi, y compris lorsque des correctifs sont disponibles uniquement pour téléchargement.
+- Les boîtes de dialogue de déploiement restent ouvertes pendant le traitement d’une demande de déploiement, au lieu d’être fermées immédiatement.
+- Le déploiement du texte de remplacement explique désormais lorsque la page d’origine ne peut pas être déterminée et que la cible **Source** n’est pas disponible.
+- La couverture d’audit dans les paramètres répertorie désormais les vérifications de chaîne de redirection activées au lieu des vérifications de page d’erreur 404 et décrit la section comme une vue en lecture seule des audits disponibles.
 
 ## 2-8 Novembre 2026 {#november-2-8-2026}
 
