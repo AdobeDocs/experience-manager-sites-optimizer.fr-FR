@@ -250,7 +250,7 @@ Utilisez un ticket à émission unique lorsqu’un correctif a besoin de son pro
    ![Opportunité de texte de remplacement manquante avec une image sélectionnée et l’action Créer un ticket disponible](./assets/jira-integration/alt-text-select-issue.png){align="center"}
 
 1. Sélectionnez **Créer un ticket**.
-1. Dans la boîte de dialogue **Créer un ticket Jira**, conservez le **nom du ticket** prérempli, tel que `[ASO] Missing alt text – found on https://www.adobe.com/products/photoshop/generative-fill.html`, ou modifiez-le.
+1. Dans la boîte de dialogue **Créer un ticket Jira**, conservez le **nom du ticket** prérempli, tel que `[ASO] Missing alt text – found on https://www.adobe.com/fr/products/photoshop/generative-fill.html`, ou modifiez-le.
 1. Vérifiez les sections **Nom de l&#39;événement** et **Description de l&#39;événement**. La description répertorie l’**URL de la page**, l’**URL de l’image** et le **texte de remplacement suggéré**.
 
    ![Boîte de dialogue Créer un ticket Jira pour le texte secondaire manquant indiquant le nom du ticket, le projet, le type de problème et un bloc de problème](./assets/jira-integration/alt-text-dialog.png){align="center"}
@@ -261,15 +261,15 @@ Le ticket Jira répertorie la page affectée, suivi du problème :
 
 ```markdown
 **Affected pages:**
-- https://www.adobe.com/products/photoshop/generative-fill.html
+- https://www.adobe.com/fr/products/photoshop/generative-fill.html
 
 ---
 
-**[ASO] Missing alt text – found on https://www.adobe.com/products/photoshop/generative-fill.html**
+**[ASO] Missing alt text – found on https://www.adobe.com/fr/products/photoshop/generative-fill.html**
 
-**Page URL:** https://www.adobe.com/products/photoshop/generative-fill.html
+**Page URL:** https://www.adobe.com/fr/products/photoshop/generative-fill.html
 
-**Image URL:** https://www.adobe.com/cc-shared/fragments/products/photoshop/generative-fill/personalization/media_1986ceaab1420f3df0c4ff92b962e01bd402c0d53.jpg?width=750&format=jpg&optimize=medium
+**Image URL:** https://www.adobe.com/fr/cc-shared/fragments/products/photoshop/generative-fill/personalization/media_1986ceaab1420f3df0c4ff92b962e01bd402c0d53.jpg?width=750&format=jpg&optimize=medium
 
 **Suggested alt text:** Photoshop Generate Similar displays three variations of a red-and-green tomato on a plate.
 ```
@@ -303,7 +303,7 @@ Sites Optimizer crée un ticket. Il répertorie les pages de référence, suivie
 
 **Broken target URL:** https://www.adobe.com/support/flash/how/subjects/jpdemo/
 
-**Suggested redirect:** https://www.adobe.com/support/flash/
+**Suggested redirect:** https://www.adobe.com/fr/support/flash/
 
 ---
 
@@ -311,7 +311,7 @@ Sites Optimizer crée un ticket. Il répertorie les pages de référence, suivie
 
 **Broken target URL:** https://www.adobe.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash&P5_Language=English
 
-**Suggested redirect:** https://www.adobe.com/shockwave/download/
+**Suggested redirect:** https://www.adobe.com/fr/shockwave/download/
 ```
 
 ![Ticket Jira créé à partir de deux liens retour rompus affichant les pages de référence et une section pour chaque lien retour](./assets/jira-integration/broken-backlinks-jira-ticket.png){align="center"}
