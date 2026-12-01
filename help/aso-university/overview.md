@@ -1,9 +1,9 @@
 ---
 title: Adobe Sites Optimizer University
 description: Découvrez les principes fondamentaux de l’optimisation et de l’optimisation des sites web et comment saisir les opportunités de Adobe Experience Manager Sites Optimizer, avec Sites Optimizer University.
-source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
+source-git-commit: 8423651f28742ea9a9e0d70901e7c47d50a1acc2
 workflow-type: tm+mt
-source-wordcount: '391'
+source-wordcount: '379'
 ht-degree: 3%
 ---
 
@@ -25,7 +25,7 @@ Explorez les développements en matière de recherche et d’IA et comprenez ce 
 
 Qu’est-ce qu’un agent d’IA personnel ?
 
-**Bientôt disponible.** Expliquez ce que sont les agents d’IA personnels, en quoi ils diffèrent des chatbots et comment ils peuvent aider les personnes à accomplir des tâches.
+Expliquez ce que sont les agents d’IA personnels, en quoi ils diffèrent des chatbots et comment ils peuvent aider les personnes à accomplir des tâches.
 
 [Bientôt disponible](news-and-insights/what-is-a-personal-ai-agent.md)
 :::
@@ -41,7 +41,7 @@ Découvrez ce que les opportunités d’Adobe Sites Optimizer signifient, pourqu
 
 Correctif automatique sous Source : vérifier et appliquer vos optimisations
 
-**Bientôt disponible.** Expliquez ce que signifie « corriger à la source » et démontrez le processus de révision et d’application d’une opportunité prise en charge.
+Expliquez ce que signifie « corriger à la source » et démontrez le processus de révision et d’application d’une opportunité prise en charge.
 
 [Bientôt disponible](aso-in-action/autofix-at-source-review-and-apply-your-optimizations.md)
 :::
@@ -50,7 +50,7 @@ Correctif automatique sous Source : vérifier et appliquer vos optimisations
 
 Liens internes rompus : rechercher et résoudre les problèmes de navigation
 
-**Bientôt disponible.** Expliquez comment les liens internes rompus affectent la navigation et montrez comment les examiner et y remédier dans Adobe Sites Optimizer.
+Expliquez comment les liens internes rompus affectent la navigation et montrez comment les examiner et y remédier dans Adobe Sites Optimizer.
 
 [Bientôt disponible](aso-in-action/broken-internal-links-find-and-fix-navigation-issues.md)
 :::
@@ -59,7 +59,7 @@ Liens internes rompus : rechercher et résoudre les problèmes de navigation
 
 Backlinks rompus : vérifier et corriger les connexions perdues
 
-**Bientôt disponible.** Expliquez les liens entrants rompus, leur importance et comment passer en revue les actions recommandées par Adobe Sites Optimizer.
+Expliquez les liens entrants rompus, leur importance et comment passer en revue les actions recommandées par Adobe Sites Optimizer.
 
 [Bientôt disponible](aso-in-action/broken-backlinks-review-and-address-lost-connections.md)
 :::
@@ -68,7 +68,7 @@ Backlinks rompus : vérifier et corriger les connexions perdues
 
 Texte de remplacement de l’image : révision et amélioration des descriptions
 
-**Bientôt disponible.** Expliquez l’objectif du texte secondaire et montrez comment examiner les suggestions pour obtenir des descriptions d’image plus utiles.
+Expliquez l’objectif du texte secondaire et montrez comment examiner les suggestions pour obtenir des descriptions d’image plus utiles.
 
 [Bientôt disponible](aso-in-action/image-alt-text-review-and-improve-your-descriptions.md)
 :::
@@ -86,7 +86,7 @@ Expliquez le rôle des en-têtes H1 et des balises meta, puis montrez comment pa
 
 Actualisation du contenu : examiner et actualiser votre contenu
 
-**Bientôt disponible.** Expliquez ce qui rend le contenu obsolète et comment Adobe Sites Optimizer peut aider les clients à identifier les pages qui peuvent nécessiter une attention particulière.
+Expliquez ce qui rend le contenu obsolète et comment Adobe Sites Optimizer peut aider les clients à identifier les pages qui peuvent nécessiter une attention particulière.
 
 [Bientôt disponible](aso-in-action/content-freshness-review-and-refresh-your-content.md)
 :::

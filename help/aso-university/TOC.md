@@ -2,21 +2,21 @@
 user-guide-title: Adobe Sites Optimizer University
 user-guide-description: Centre d’apprentissage de l’université Sites Optimizer
 hide: true
-source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
+source-git-commit: 8423651f28742ea9a9e0d70901e7c47d50a1acc2
 workflow-type: tm+mt
-source-wordcount: '44'
-ht-degree: 20%
+source-wordcount: '56'
+ht-degree: 1%
 ---
 
 # Adobe Sites Optimizer University {#aso-university}
 
 + [Vue d’ensemble](overview.md)
 + Informations et perspectives {#news-and-insights}
-  + [Qu’est-ce qu’un agent d’IA personnel ?](news-and-insights/what-is-a-personal-ai-agent.md)
+  + [Qu’est-ce qu’un agent d’IA personnel ? (Bientôt disponible)](news-and-insights/what-is-a-personal-ai-agent.md)
 + Adobe Sites Optimizer en action {#aso-in-action}
-  + [Correctif automatique sous Source](aso-in-action/autofix-at-source-review-and-apply-your-optimizations.md)
-  + [Liens internes rompus](aso-in-action/broken-internal-links-find-and-fix-navigation-issues.md)
-  + [Backlinks rompus](aso-in-action/broken-backlinks-review-and-address-lost-connections.md)
-  + [Texte secondaire de l’image](aso-in-action/image-alt-text-review-and-improve-your-descriptions.md)
+  + [Correctif automatique sur Source (bientôt disponible)](aso-in-action/autofix-at-source-review-and-apply-your-optimizations.md)
+  + [Liens internes rompus (bientôt disponible)](aso-in-action/broken-internal-links-find-and-fix-navigation-issues.md)
+  + [Backlinks rompus (bientôt disponible)](aso-in-action/broken-backlinks-review-and-address-lost-connections.md)
+  + [Texte de remplacement de l’image (bientôt disponible)](aso-in-action/image-alt-text-review-and-improve-your-descriptions.md)
   + [Balises H1 et Meta](aso-in-action/h1-and-meta-tags-review-and-optimize-your-page-signals.md)
-  + [Actualisation du contenu](aso-in-action/content-freshness-review-and-refresh-your-content.md)
+  + [Actualisation du contenu (bientôt disponible)](aso-in-action/content-freshness-review-and-refresh-your-content.md)
