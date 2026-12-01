@@ -124,7 +124,7 @@ Des en-têtes, des titres et des descriptions clairs peuvent faciliter la compr�
 
 ### Documentation connexe
 
-- [Prise en main d’Adobe Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-- [Opportunité de métadonnées non valides ou manquantes](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
+- [Prise en main d’Adobe Sites Optimizer](https://experienceleague.adobe.com/fr/docs/experience-manager-sites-optimizer/content/documentation/basics)
+- [Opportunité de métadonnées non valides ou manquantes](https://experienceleague.adobe.com/fr/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
 - [Génération de liens de titre par Google](https://developers.google.com/search/docs/appearance/title-link)
 - [Comment Google génère des fragments de code de recherche](https://developers.google.com/search/docs/appearance/snippet)
