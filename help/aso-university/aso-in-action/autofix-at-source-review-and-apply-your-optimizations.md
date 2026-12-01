@@ -1,17 +1,17 @@
 ---
-title: Amélioration du texte de remplacement de l’image
-description: Découvrez l’objectif du texte secondaire et comment consulter des suggestions pour des descriptions d’image plus utiles.
+title: 'Correctif automatique sous Source : vérifier et appliquer vos optimisations'
+description: Expliquez ce que signifie « corriger à la source » et démontrez le processus de révision et d’application d’une opportunité prise en charge.
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '117'
+source-wordcount: '131'
 ht-degree: 2%
 ---
-# Amélioration du texte de remplacement de l’image
+# Correctif automatique sous Source : vérifier et appliquer vos optimisations
 
 [!BADGE Bientôt disponible]{type=Informative tooltip="Cette leçon arrive bientôt. Consultez les mises à jour pour en savoir plus."}
 
@@ -24,8 +24,8 @@ Cette leçon décrit l’opportunité, présente le workflow pris en charge dans
 
 ## Ce que vous apprenez.
 
-* Découvrez l’objectif du texte secondaire et comment consulter des suggestions pour des descriptions d’image plus utiles.
+* Expliquez ce que signifie « corriger à la source » et démontrez le processus de révision et d’application d’une opportunité prise en charge.
 
-![Vidéo bientôt disponible : amélioration du texte de remplacement de l&#39;image](../assets/coming-soon.png)
+![Vidéo bientôt disponible : correction automatique sur Source : vérifier et appliquer vos optimisations](../assets/coming-soon.png)
 
 Pour obtenir des instructions détaillées et connaître les conditions requises, consultez la [documentation de Sites Optimizer](../../documentation/overview.md).

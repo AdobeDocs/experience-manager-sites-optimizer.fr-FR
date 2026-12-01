@@ -1,12 +1,12 @@
 ---
 title: Qu’est-ce qu’un agent d’IA personnel ?
-description: Découvrez ce que sont les agents d’IA personnels, en quoi ils diffèrent des chatbots et comment ils peuvent aider les personnes à effectuer des tâches.
+description: Expliquez ce que sont les agents d’IA personnels, en quoi ils diffèrent des chatbots et comment ils peuvent aider les personnes à accomplir des tâches.
 role: Admin, Leader, User
 level: Beginner
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
 source-wordcount: '117'
 ht-degree: 2%
@@ -24,7 +24,7 @@ Cette leçon explique un concept à l’aide d’exemples pratiques et de visual
 
 ## Ce que vous apprenez.
 
-* Découvrez ce que sont les agents d’IA personnels, en quoi ils diffèrent des chatbots et comment ils peuvent aider les personnes à effectuer des tâches.
+* Expliquez ce que sont les agents d’IA personnels, en quoi ils diffèrent des chatbots et comment ils peuvent aider les personnes à accomplir des tâches.
 
 ![Vidéo à venir : Qu&#39;est-ce qu&#39;un agent d&#39;IA personnel ?](../assets/coming-soon.png)
 

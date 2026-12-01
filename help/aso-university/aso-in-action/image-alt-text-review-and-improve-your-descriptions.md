@@ -1,17 +1,17 @@
 ---
-title: 'Prise en main d’ASO : votre première visite guidée du produit'
-description: Parcourez l’interface du produit et découvrez où trouver et examiner les opportunités d’optimisation.
+title: 'Texte de remplacement de l’image : révision et amélioration des descriptions'
+description: Expliquez l’objectif du texte secondaire et montrez comment examiner les suggestions pour obtenir des descriptions d’image plus utiles.
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '123'
+source-wordcount: '131'
 ht-degree: 2%
 ---
-# Prise en main d’ASO : votre première visite guidée du produit
+# Texte de remplacement de l’image : révision et amélioration des descriptions
 
 [!BADGE Bientôt disponible]{type=Informative tooltip="Cette leçon arrive bientôt. Consultez les mises à jour pour en savoir plus."}
 
@@ -24,8 +24,8 @@ Cette leçon décrit l’opportunité, présente le workflow pris en charge dans
 
 ## Ce que vous apprenez.
 
-* Parcourez l’interface du produit et découvrez où trouver et examiner les opportunités d’optimisation.
+* Expliquez l’objectif du texte secondaire et montrez comment examiner les suggestions pour obtenir des descriptions d’image plus utiles.
 
-![Vidéo bientôt disponible : Prise en main d&#39;ASO : votre première visite du produit](../assets/coming-soon.png)
+![Vidéo bientôt disponible : Image Texte de remplacement : revoir et améliorer vos descriptions](../assets/coming-soon.png)
 
 Pour obtenir des instructions détaillées et connaître les conditions requises, consultez la [documentation de Sites Optimizer](../../documentation/overview.md).

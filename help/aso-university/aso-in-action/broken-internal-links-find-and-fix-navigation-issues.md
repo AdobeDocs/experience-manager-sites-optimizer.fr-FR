@@ -1,17 +1,17 @@
 ---
-title: 'Correctif automatique sur Source : comment l’ASO corrige les problèmes liés au contenu Source de votre site web'
-description: Découvrez ce que signifie la correction à la source et comment examiner et appliquer un correctif pour une opportunité prise en charge.
+title: 'Liens internes rompus : rechercher et résoudre les problèmes de navigation'
+description: Expliquez comment les liens internes rompus affectent la navigation et montrez comment les examiner et y remédier dans Adobe Sites Optimizer.
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '147'
+source-wordcount: '135'
 ht-degree: 2%
 ---
-# Correctif automatique sur Source : comment l’ASO corrige les problèmes liés au contenu Source de votre site web
+# Liens internes rompus : rechercher et résoudre les problèmes de navigation
 
 [!BADGE Bientôt disponible]{type=Informative tooltip="Cette leçon arrive bientôt. Consultez les mises à jour pour en savoir plus."}
 
@@ -24,8 +24,8 @@ Cette leçon décrit l’opportunité, présente le workflow pris en charge dans
 
 ## Ce que vous apprenez.
 
-* Découvrez ce que signifie la correction à la source et comment examiner et appliquer un correctif pour une opportunité prise en charge.
+* Expliquez comment les liens internes rompus affectent la navigation et montrez comment les examiner et y remédier dans Adobe Sites Optimizer.
 
-![Vidéo à venir : Autofix sur Source : Comment l&#39;ASO corrige les problèmes liés au contenu Source de votre site Web](../assets/coming-soon.png)
+![Vidéo bientôt disponible : liens internes rompus : rechercher et corriger des problèmes de navigation](../assets/coming-soon.png)
 
 Pour obtenir des instructions détaillées et connaître les conditions requises, consultez la [documentation de Sites Optimizer](../../documentation/overview.md).
