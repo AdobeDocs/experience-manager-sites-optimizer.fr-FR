@@ -1,6 +1,6 @@
 ---
 title: Paramètres de Sites Optimizer
-description: Découvrez comment configurer les paramètres de Sites Optimizer et les intégrer à d’autres outils.
+description: Découvrez comment configurer les paramètres de Sites Optimizer et l’intégrer à d’autres outils.
 TQID: https://experienceleague.adobe.com/eznjSHZgAmCh-ek-XE-lLtuoGJxC0yY4UVrmPjc0KYo
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
@@ -8,10 +8,10 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: c372679073253df686a77daccb6cb548622181f5
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '749'
-ht-degree: 100%
+source-wordcount: '796'
+ht-degree: 94%
 ---
 # Paramètres de Sites Optimizer
 
@@ -46,7 +46,7 @@ Dans AEM Sites Optimizer, accédez à **Paramètres → Connecter à AEM Site
 - **URL de la source du contenu** : URL du dossier SharePoint ou du dossier Google Drive qui soutient votre site EDS, par exemple :
   `https://drive.google.com/drive/folders/...` ou `https://myorg.sharepoint.com/...`
 
-Une fois que vous avez saisi l’URL de la source du contenu, AEM Sites Optimizer détecte le type de votre source de contenu et affiche les instructions d’accès appropriées ci-dessous.
+Une fois que vous avez saisi l’URL de la source de contenu, AEM Sites Optimizer détecte le type de votre source de contenu et affiche les instructions d’accès appropriées ci-dessous.
 
 ### Étape 2 : accorder l’accès à votre source de contenu
 
@@ -88,7 +88,7 @@ Si l’URL de la source du contenu utilise le domaine SharePoint de votre entre
 
 >[!NOTE]
 >
->L’octroi du consentement d’administration nécessite des droits d’administration de locataire. Si vous n’en disposez pas, demandez à votre administrateur ou administratrice informatique ou Azure de terminer cette étape avant de continuer.
+>L’octroi du consentement administrateur nécessite des droits d’administration de locataire. Si vous n’en disposez pas, demandez à votre administrateur ou administratrice informatique ou Azure de terminer cette étape avant de continuer.
 
 ##### Étape 2c : créer un secret client
 
@@ -153,4 +153,8 @@ Cliquez sur **Valider la connexion** pour confirmer l’accès, puis sur **Enreg
 4. Décochez **Envoyer une notification** et cliquez sur **Envoyer**.
 
 Une fois le partage terminé, cliquez sur **Valider la connexion** dans la boîte de dialogue, puis cliquez sur **Enregistrer**.
+
+## Paramètres de contrôle en amont
+
+La carte **Paramètres de contrôle en amont** ouvre les paramètres des audits de contrôle en amont, tels que les liens à ignorer. Select **Gérer les paramètres** pour les ouvrir. Vous pouvez modifier les paramètres d’un site ou de l’ensemble de l’organisation si vous y êtes autorisé. Pour plus d&#39;informations, voir [Paramètres de contrôle en amont](./preflight/audit-settings.md).
 
