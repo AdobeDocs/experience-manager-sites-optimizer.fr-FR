@@ -19,7 +19,7 @@ Le contrôle en amont effectue un audit de votre page afin d’identifier les op
 Pour exécuter des audits de contrôle en amont sur une page :
 
 1. Ouvrez la page à auditer dans votre [environnement de création](./access-preflight.md) (éditeur universel, création basée sur les documents ou éditeur de page AEM Sites).
-1. Ouvrez le [panneau Contrôle en amont ](./access-preflight.md). Le contrôle en amont s’ouvre sur l’écran d’entrée **Exécuter l’audit de préparation des performances**.
+1. Ouvrez le [panneau Contrôle en amont &#x200B;](./access-preflight.md). Le contrôle en amont s’ouvre sur l’écran d’entrée **Exécuter l’audit de préparation des performances**.
 1. Si nécessaire, ouvrez **Options** (l’icône curseurs) pour inclure des liens de navigation du site dans l’audit des liens internes. Ce paramètre est désactivé par défaut. Selon votre environnement, **Options** apparaît dans l’en-tête ou dans **Autres actions** (**...**). Voir [Inclure les liens de navigation du site](./opportunities/seo/internal-links.md#include-site-navigation-links).
 1. Select **Analyser la page**. Le contrôle en amont exécute tous ses audits sur la page active et ouvre le tableau de bord des résultats, où il affiche le pourcentage d’audits réussis et les opportunités trouvées, regroupées par catégorie.
 
