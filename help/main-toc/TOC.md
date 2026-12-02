@@ -2,10 +2,10 @@
 user-guide-title: Experience Manager Sites Optimizer
 breadcrumb-title: AEM Sites Optimizer
 user-guide-description: Voici une description du guide d’utilisation qui s’affichera sur la page de destination.
-source-git-commit: bde4b829ceb9c97cb6510c2efc0fa2d322135d21
+source-git-commit: a5675957ff4ff7d7097d4c301c991a529fb43010
 workflow-type: tm+mt
-source-wordcount: '145'
-ht-degree: 91%
+source-wordcount: '150'
+ht-degree: 92%
 ---
 
 # Experience Manager Sites Optimizer {#content}
@@ -55,8 +55,11 @@ ht-degree: 91%
     + Audits{#preflight-audits}
       + [Vue d’ensemble](/help/documentation/preflight/audits.md)
       + [Résultats de l’audit](/help/documentation/preflight/audit-results.md)
+      + [Paramètres d’audit](/help/documentation/preflight/audit-settings.md)
       + Catégories d’audit{#preflight-opportunities}
-        + [Accessibilité](/help/documentation/preflight/opportunities/accessibility.md)
+        + Accessibilité{#preflight-accessibility}
+          + [Vue d’ensemble](/help/documentation/preflight/opportunities/accessibility.md)
+          + [Texte alternatif](/help/documentation/preflight/opportunities/accessibility/alt-text.md)
         + SEO{#preflight-seo}
           + [Vue d’ensemble](/help/documentation/preflight/opportunities/seo.md)
           + [Métadonnées](/help/documentation/preflight/opportunities/seo/metatags.md)

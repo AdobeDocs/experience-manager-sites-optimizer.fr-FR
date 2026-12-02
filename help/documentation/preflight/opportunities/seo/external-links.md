@@ -5,9 +5,9 @@ badgePreflightSEO: label="Contrôle en amont - SEO" type="Caution" url="../seo.m
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '1117'
+source-wordcount: '1256'
 ht-degree: 0%
 ---
 # Contrôle en amont - Audit des liens externes
@@ -48,11 +48,19 @@ Un lien peut être à la fois non sécurisé et rompu, ou à la fois non sécuri
 
 ## Quels liens sont vérifiés
 
-Chaque lien externe de la page est coché. Un lien externe est tout lien dont l’hôte diffère de la page que vous modifiez. L’hôte est le nom de domaine plus tout port non standard, tel que `:8443`. Les sous-domaines sont comptés comme des hôtes différents. Par conséquent, `blog.example.com` et `example.com` sont tous deux externes à `www.example.com`. Les liens vers le même hôte, y compris les liens `http://` vers votre propre site, sont plutôt couverts par l’audit [Liens internes](./internal-links.md). Les liens de navigation du site sont toujours inclus, car le paramètre **Afficher les liens de navigation du site** s’applique uniquement à l’audit des liens internes. Les liens tels que `mailto:`, `tel:` et `javascript:` sont ignorés.
+Chaque lien externe de la page est vérifié, à l&#39;exception des liens vers un domaine dans [Domaines à ignorer](#ignore-specific-domains). Un lien externe est tout lien dont l’hôte diffère de la page que vous modifiez. L’hôte est le nom de domaine plus tout port non standard, tel que `:8443`. Les sous-domaines sont comptés comme des hôtes différents. Par conséquent, `blog.example.com` et `example.com` sont tous deux externes à `www.example.com`. Les liens vers le même hôte, y compris les liens `http://` vers votre propre site, sont plutôt couverts par l’audit [Liens internes](./internal-links.md). Les liens de navigation du site sont toujours inclus, car le paramètre **Afficher les liens de navigation du site** s’applique uniquement à l’audit des liens internes. Les liens tels que `mailto:`, `tel:` et `javascript:` sont ignorés.
 
 Chaque lien est signalé une fois, même s’il apparaît plusieurs fois sur la page ou avec des ancres différentes, telles que `#pricing` et `#features`. L’opportunité met en évidence la première place où apparaît le lien.
 
 Les liens que le vérificateur de liens d’AEM a déjà marqués comme non valides sont inclus dans l’audit, même si l’éditeur supprime le lien cliquable de la page. Ils sont revérifiés plutôt que d’être approuvés, de sorte qu’un lien qui a commencé à fonctionner depuis n’est pas signalé.
+
+## Ignorer les domaines spécifiques
+
+Pour arrêter la vérification des liens vers un domaine, ajoutez le domaine aux **domaines à ignorer** dans les [paramètres d&#39;audit de contrôle en amont](../../audit-settings.md#external-links-domains-to-ignore). Les liens vers un domaine ignoré et vers ses sous-domaines ne sont pas vérifiés et ne sont pas signalés. Par exemple, `example.com` ignore également `www.example.com` et `blog.example.com`.
+
+Vous pouvez définir **Domaines à ignorer** pour un site ou pour l&#39;ensemble de votre organisation si vous disposez des autorisations nécessaires. Saisissez uniquement un nom de domaine, tel que `example.com`, sans `https://`, un chemin, un port, des espaces ou des caractères génériques. Saisissez un nom de domaine internationalisé sous sa forme `xn--` (punycode). Chaque liste peut comporter jusqu’à 200 domaines. Les paramètres s’appliquent à l’exécution de contrôle en amont suivante.
+
+Pour ouvrir ces paramètres à partir du contrôle en amont, sélectionnez **Paramètres des liens externes** (icône d’engrenage) à la fin du titre de l’audit sur la page de détails. Elles s’ouvrent dans un nouvel onglet du navigateur.
 
 ## Filtrer les résultats
 
@@ -70,7 +78,7 @@ Si un lien comporte plusieurs opportunités, par exemple un lien non sécurisé 
 
 * **Adresses privées :** les liens vers des adresses réseau privées ou internes, telles qu&#39;un site intranet, ne sont pas vérifiés et ne sont pas signalés.
 * **Limites de temps :** chaque lien possède sa propre limite de temps. Par conséquent, un site lent n&#39;empêche pas la vérification d&#39;autres liens. Chaque lien de la page obtient un résultat. Un lien qui ne répond pas à temps, même après une reprise, est signalé comme **Lien non vérifié** plutôt que rompu.
-* **Domaines exclus :** la configuration de votre site peut exclure des domaines spécifiques de la vérification. Les liens vers un domaine exclu ou vers l’un de ses sous-domaines ne sont pas vérifiés et ne sont pas signalés.
+* **Domaines exclus :** les liens vers un domaine dans **Domaines à ignorer**, ou vers l&#39;un de ses sous-domaines, ne sont pas vérifiés et ne sont pas signalés. Voir [Ignorer les domaines spécifiques](#ignore-specific-domains).
 * **Vue côté serveur :** le contrôle en amont vérifie les liens externes à partir des serveurs Adobe plutôt qu’à partir de votre navigateur. Un site qui se comporte différemment en fonction de l’emplacement, de la connexion ou de la détection des robots peut renvoyer un résultat différent de celui que vous voyez dans votre navigateur. Ces liens sont généralement signalés comme **Lien non vérifié** plutôt que comme rompu.
 
 ## Comment résoudre

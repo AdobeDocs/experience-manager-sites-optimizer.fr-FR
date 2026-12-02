@@ -5,9 +5,9 @@ badgePreflightSEO: label="Contrôle en amont - SEO" type="Caution" url="./seo.md
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '206'
+source-wordcount: '228'
 ht-degree: 0%
 ---
 # Contrôle en amont - audits d’optimisation du moteur de recherche (SEO)
@@ -16,7 +16,7 @@ ht-degree: 0%
 
 La catégorie **SEO** dans Contrôle en amont regroupe les audits qui évaluent dans quelle mesure une page est optimisée pour les moteurs de recherche. Lorsque vous exécutez un audit de contrôle en amont, ces audits évaluent les métadonnées, la structure d’en-tête, les liens et le contenu de la page, ainsi que les opportunités de surface que vous pouvez examiner et résoudre avant de les publier.
 
-Dans le tableau de bord des résultats, développez la catégorie **SEO** pour afficher chaque audit, s’il a réussi et le nombre d’opportunités trouvées. Sélectionnez un audit pour ouvrir sa page de détails et parcourir les opportunités. Pour savoir comment interpréter les résultats et résoudre les opportunités, consultez [Résultats d’audit en contrôle en amont](../audit-results.md).
+Dans le tableau de bord des résultats, développez la catégorie **SEO** pour afficher chaque audit, s’il a réussi et le nombre d’opportunités trouvées. Select un audit pour ouvrir sa page de détails et étudier les opportunités. Pour savoir comment interpréter les résultats et résoudre les opportunités, consultez [Résultats d’audit en contrôle en amont](../audit-results.md).
 
 La catégorie SEO comprend les audits suivants :
 
@@ -27,3 +27,5 @@ La catégorie SEO comprend les audits suivants :
 * [Canonique](./seo/canonical.md) - Vérifie le lien canonique de la page.
 * [Taille du corps](./seo/body-size.md) - Vérifie la quantité de contenu du corps sur la page.
 * [Lorem ipsum](./seo/lorem-ipsum.md) - Détecte le texte d’espace réservé restant dans le contenu.
+
+Certains de ces audits comportent des paramètres que vous pouvez modifier pour votre site, tels que les liens à ignorer. Voir [Paramètres de contrôle en amont](../audit-settings.md).
