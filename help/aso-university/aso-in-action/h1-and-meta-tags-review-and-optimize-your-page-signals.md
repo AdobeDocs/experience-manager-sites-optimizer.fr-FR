@@ -8,7 +8,7 @@ duration: 421
 last-substantial-update: 2026-12-01
 jira: KT-23323
 hide: true
-source-git-commit: fe9e480690b875a6deda9604f1d90850fd3c37a1
+source-git-commit: e89479c4c41b14c5a76a3de855a1a2d788064805
 workflow-type: tm+mt
 source-wordcount: '1764'
 ht-degree: 0%
@@ -23,7 +23,7 @@ Regardez la leçon, puis utilisez l’article ci-dessous pour passer en revue le
 
 L’opportunité **H1 &amp; Meta Tags** dans Adobe Sites Optimizer suggère des améliorations de l’en-tête principal, de la balise de titre et de la méta-description d’une page. Il rassemble la recherche par mots-clés, la sélection de pages et les vérifications du libellé proposé afin que vous puissiez examiner les recommandations plutôt que de rédiger chaque modification à partir de zéro. Vous décidez des modifications à modifier ou à approuver. La mise à jour de la source de contenu et la publication de la page active sont des étapes distinctes.
 
-Pour obtenir des conseils sur les produits publics associés, consultez l’[opportunité de métadonnées non valide ou manquante](https://experienceleague.adobe.com/fr/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata).
+Pour obtenir des conseils sur les produits publics associés, consultez l’[opportunité de métadonnées non valide ou manquante](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata).
 
 Cet article suit le workflow illustré dans la vidéo Adobe Sites Optimizer University qui l’accompagne.
 
@@ -77,7 +77,7 @@ La leçon explique comment Adobe Sites Optimizer utilise la recherche et les don
 
 Pour chaque groupe pertinent, le système sélectionne une page éligible la mieux adaptée. Cela permet d’éviter que plusieurs pages soient en concurrence pour le même objectif de recherche. S’il n’y a pas suffisamment d’informations pour établir une correspondance appropriée, une recommandation peut être différée.
 
-![Schéma de principe du processus de correspondance de la leçon. Les données de recherche et de mots-clés Semrush informent les groupes de requêtes avec une intention similaire. Un groupe pertinent est associé à une page éligible la plus adaptée. Les recommandations sont évaluées séparément pour leur H1, leur balise de titre et leur méta-description. Par conséquent, toutes les balises n’ont pas besoin d’être modifiées. Une recommandation peut être différée s&#39;il n&#39;y a pas assez d&#39;informations pour une correspondance appropriée.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png)
+![Schéma de principe du processus de correspondance de la leçon. Les données de recherche et de mots-clés Semrush informent les groupes de requêtes avec une intention similaire. Un groupe pertinent est associé à une page éligible la plus adaptée. Les recommandations sont évaluées séparément pour leur H1, leur balise de titre et leur méta-description. Par conséquent, toutes les balises n’ont pas besoin d’être modifiées. Une recommandation peut être différée s&#39;il n&#39;y a pas assez d&#39;informations pour une correspondance appropriée.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png){width="66%" align="center"}
 
 *La leçon connecte l’intention de recherche à une page appropriée, puis évalue les recommandations pour chaque balise séparément.*
 
@@ -95,13 +95,13 @@ La présentation utilise Frescopa Coffee avec des données d’exemple préparé
 
 1. **Comparer les recommandations existantes et existantes.** Vérifiez que le texte proposé reflète l’objet, les produits et les revendications de la page. Une correspondance de mots-clés n’est utile que lorsqu’elle correspond au contenu.
 
-   ![Le tableau Corriger les balises de métadonnées compare les valeurs existantes et recommandées pour le H1, le titre de Meta et la description de Meta.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png)
+   ![Le tableau Corriger les balises de métadonnées compare les valeurs existantes et recommandées pour le H1, le titre de Meta et la description de Meta.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png){align="center"}
 
    *Comparer le libellé existant avec chaque recommandation. Frescopa Coffee a préparé des données d’exemple, capturées à 5 h 43 dans la vidéo.*
 
 1. **Raisonnement de l’IA Open View.** Lisez l’explication à côté de la page elle-même. La justification appuie la décision; elle ne remplace pas la vérification des faits.
 
-   ![La fenêtre contextuelle de justification de l&#39;IA explique comment le titre proposé rend les capsules de café et de café en sac de la page plus explicites tout en conservant le nom Frescopa.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png)
+   ![La fenêtre contextuelle de justification de l&#39;IA explique comment le titre proposé rend les capsules de café et de café en sac de la page plus explicites tout en conservant le nom Frescopa.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png){align="center"}
 
    *Lisez la justification de l&#39;IA à côté de la page avant d&#39;accepter le libellé. Données d’exemple préparées, capturées à 06:01.*
 
@@ -109,7 +109,7 @@ La présentation utilise Frescopa Coffee avec des données d’exemple préparé
 
 1. **Choisissez l&#39;action d&#39;achèvement appropriée.** Utilisez **Marquer comme déployé** uniquement pour enregistrer une modification effectuée ailleurs. Pour appliquer les lignes approuvées par le biais d’une connexion prise en charge, le workflow démontré utilise **Déployer en mode de création**.
 
-   ![Trois lignes de recommandation sont sélectionnées et le bouton Déployer vers l&#39;auteur est activé. Une bannière indique Simulation locale : aucun changement de site.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png)
+   ![Trois lignes de recommandation sont sélectionnées et le bouton Déployer vers l&#39;auteur est activé. Une bannière indique Simulation locale : aucun changement de site.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png){align="center"}
 
    *Select a examiné les lignes avant d’utiliser Déployer vers l’auteur. Simulation locale avec des données d’exemple préparées, capturées à 06:21:. Aucun changement de site n’a eu lieu. La mise à jour de la source ne publie pas la page.*
 
@@ -137,12 +137,12 @@ Adobe Sites Optimizer intègre la détection des problèmes de métadonnées, la
 
 ### Opportunité de métadonnées non valides ou manquantes
 
-La documentation [Opportunité de métadonnées non valide ou manquante](https://experienceleague.adobe.com/fr/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata) d’Adobe décrit l’identification des problèmes de métadonnées, la génération des valeurs suggérées, l’affichage de la justification de l’IA et la modification des suggestions. La vidéo Balises H1 et Meta illustre le processus de révision dans son interface enregistrée. Vérifiez les exigences de connexion, les autorisations et les instructions de déploiement actuelles pour votre propre site avant d’appliquer les modifications.
+La documentation [Opportunité de métadonnées non valide ou manquante](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata) d’Adobe décrit l’identification des problèmes de métadonnées, la génération des valeurs suggérées, l’affichage de la justification de l’IA et la modification des suggestions. La vidéo Balises H1 et Meta illustre le processus de révision dans son interface enregistrée. Vérifiez les exigences de connexion, les autorisations et les instructions de déploiement actuelles pour votre propre site avant d’appliquer les modifications.
 
 ## Documentation connexe
 
-* [Prise en main d’Adobe Sites Optimizer](https://experienceleague.adobe.com/fr/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [Opportunité de métadonnées non valides ou manquantes](https://experienceleague.adobe.com/fr/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
+* [Prise en main d’Adobe Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [Opportunité de métadonnées non valides ou manquantes](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
 * [Génération de liens de titre par Google](https://developers.google.com/search/docs/appearance/title-link)
 * [Comment Google génère des fragments de code de recherche](https://developers.google.com/search/docs/appearance/snippet)
 
