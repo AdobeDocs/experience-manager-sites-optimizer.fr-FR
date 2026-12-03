@@ -23,7 +23,7 @@ Regardez la leçon, puis utilisez l’article ci-dessous pour passer en revue le
 
 L’opportunité **H1 &amp; Meta Tags** dans Adobe Sites Optimizer suggère des améliorations de l’en-tête principal, de la balise de titre et de la méta-description d’une page. Il rassemble la recherche par mots-clés, la sélection de pages et les vérifications du libellé proposé afin que vous puissiez examiner les recommandations plutôt que de rédiger chaque modification à partir de zéro. Vous décidez des modifications à modifier ou à approuver. La mise à jour de la source de contenu et la publication de la page active sont des étapes distinctes.
 
-Pour obtenir des conseils sur les produits publics associés, consultez l’[opportunité de métadonnées non valide ou manquante](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata).
+Pour obtenir des conseils sur les produits publics associés, consultez l’[opportunité de métadonnées non valide ou manquante](https://experienceleague.adobe.com/fr/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata).
 
 Cet article suit le workflow illustré dans la vidéo Adobe Sites Optimizer University qui l’accompagne.
 
@@ -137,12 +137,12 @@ Adobe Sites Optimizer intègre la détection des problèmes de métadonnées, la
 
 ### Opportunité de métadonnées non valides ou manquantes
 
-La documentation [Opportunité de métadonnées non valide ou manquante](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata) d’Adobe décrit l’identification des problèmes de métadonnées, la génération des valeurs suggérées, l’affichage de la justification de l’IA et la modification des suggestions. La vidéo Balises H1 et Meta illustre le processus de révision dans son interface enregistrée. Vérifiez les exigences de connexion, les autorisations et les instructions de déploiement actuelles pour votre propre site avant d’appliquer les modifications.
+La documentation [Opportunité de métadonnées non valide ou manquante](https://experienceleague.adobe.com/fr/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata) d’Adobe décrit l’identification des problèmes de métadonnées, la génération des valeurs suggérées, l’affichage de la justification de l’IA et la modification des suggestions. La vidéo Balises H1 et Meta illustre le processus de révision dans son interface enregistrée. Vérifiez les exigences de connexion, les autorisations et les instructions de déploiement actuelles pour votre propre site avant d’appliquer les modifications.
 
 ## Documentation connexe
 
-* [Prise en main d’Adobe Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [Opportunité de métadonnées non valides ou manquantes](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
+* [Prise en main d’Adobe Sites Optimizer](https://experienceleague.adobe.com/fr/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [Opportunité de métadonnées non valides ou manquantes](https://experienceleague.adobe.com/fr/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
 * [Génération de liens de titre par Google](https://developers.google.com/search/docs/appearance/title-link)
 * [Comment Google génère des fragments de code de recherche](https://developers.google.com/search/docs/appearance/snippet)
 
