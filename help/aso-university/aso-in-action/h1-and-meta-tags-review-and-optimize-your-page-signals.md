@@ -8,7 +8,7 @@ duration: 421
 last-substantial-update: 2026-12-01
 jira: KT-23323
 hide: true
-source-git-commit: fe9e480690b875a6deda9604f1d90850fd3c37a1
+source-git-commit: e89479c4c41b14c5a76a3de855a1a2d788064805
 workflow-type: tm+mt
 source-wordcount: '1764'
 ht-degree: 0%
@@ -77,7 +77,7 @@ La leçon explique comment Adobe Sites Optimizer utilise la recherche et les don
 
 Pour chaque groupe pertinent, le système sélectionne une page éligible la mieux adaptée. Cela permet d’éviter que plusieurs pages soient en concurrence pour le même objectif de recherche. S’il n’y a pas suffisamment d’informations pour établir une correspondance appropriée, une recommandation peut être différée.
 
-![Schéma de principe du processus de correspondance de la leçon. Les données de recherche et de mots-clés Semrush informent les groupes de requêtes avec une intention similaire. Un groupe pertinent est associé à une page éligible la plus adaptée. Les recommandations sont évaluées séparément pour leur H1, leur balise de titre et leur méta-description. Par conséquent, toutes les balises n’ont pas besoin d’être modifiées. Une recommandation peut être différée s&#39;il n&#39;y a pas assez d&#39;informations pour une correspondance appropriée.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png)
+![Schéma de principe du processus de correspondance de la leçon. Les données de recherche et de mots-clés Semrush informent les groupes de requêtes avec une intention similaire. Un groupe pertinent est associé à une page éligible la plus adaptée. Les recommandations sont évaluées séparément pour leur H1, leur balise de titre et leur méta-description. Par conséquent, toutes les balises n’ont pas besoin d’être modifiées. Une recommandation peut être différée s&#39;il n&#39;y a pas assez d&#39;informations pour une correspondance appropriée.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png){width="66%" align="center"}
 
 *La leçon connecte l’intention de recherche à une page appropriée, puis évalue les recommandations pour chaque balise séparément.*
 
@@ -95,13 +95,13 @@ La présentation utilise Frescopa Coffee avec des données d’exemple préparé
 
 1. **Comparer les recommandations existantes et existantes.** Vérifiez que le texte proposé reflète l’objet, les produits et les revendications de la page. Une correspondance de mots-clés n’est utile que lorsqu’elle correspond au contenu.
 
-   ![Le tableau Corriger les balises de métadonnées compare les valeurs existantes et recommandées pour le H1, le titre de Meta et la description de Meta.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png)
+   ![Le tableau Corriger les balises de métadonnées compare les valeurs existantes et recommandées pour le H1, le titre de Meta et la description de Meta.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png){align="center"}
 
    *Comparer le libellé existant avec chaque recommandation. Frescopa Coffee a préparé des données d’exemple, capturées à 5 h 43 dans la vidéo.*
 
 1. **Raisonnement de l’IA Open View.** Lisez l’explication à côté de la page elle-même. La justification appuie la décision; elle ne remplace pas la vérification des faits.
 
-   ![La fenêtre contextuelle de justification de l&#39;IA explique comment le titre proposé rend les capsules de café et de café en sac de la page plus explicites tout en conservant le nom Frescopa.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png)
+   ![La fenêtre contextuelle de justification de l&#39;IA explique comment le titre proposé rend les capsules de café et de café en sac de la page plus explicites tout en conservant le nom Frescopa.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png){align="center"}
 
    *Lisez la justification de l&#39;IA à côté de la page avant d&#39;accepter le libellé. Données d’exemple préparées, capturées à 06:01.*
 
@@ -109,7 +109,7 @@ La présentation utilise Frescopa Coffee avec des données d’exemple préparé
 
 1. **Choisissez l&#39;action d&#39;achèvement appropriée.** Utilisez **Marquer comme déployé** uniquement pour enregistrer une modification effectuée ailleurs. Pour appliquer les lignes approuvées par le biais d’une connexion prise en charge, le workflow démontré utilise **Déployer en mode de création**.
 
-   ![Trois lignes de recommandation sont sélectionnées et le bouton Déployer vers l&#39;auteur est activé. Une bannière indique Simulation locale : aucun changement de site.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png)
+   ![Trois lignes de recommandation sont sélectionnées et le bouton Déployer vers l&#39;auteur est activé. Une bannière indique Simulation locale : aucun changement de site.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png){align="center"}
 
    *Select a examiné les lignes avant d’utiliser Déployer vers l’auteur. Simulation locale avec des données d’exemple préparées, capturées à 06:21:. Aucun changement de site n’a eu lieu. La mise à jour de la source ne publie pas la page.*
 
