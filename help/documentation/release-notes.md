@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 13b7b57ec635aa7d353bb3efe5edab8e1ea53ae8
+source-git-commit: 62db8d01393546fd61d7e7307f7fa1d9a5fa07bf
 workflow-type: tm+mt
-source-wordcount: '5248'
+source-wordcount: '6220'
 ht-degree: 1%
 ---
 
@@ -19,7 +19,62 @@ Cette page présente les dernières mises à jour, les nouvelles fonctionnalité
 
 Les fonctionnalités marquées **(Accès anticipé)** sont disponibles sur demande. Contactez votre équipe de compte ou l’ingénieur du succès client pour les activer pour votre organisation.
 
-## 16-18 Novembre 2026 {#november-16-18-2026}
+## 30 Novembre Au 2 Décembre 2026 {#november-30-december-2-2026}
+
+### Nouvelles fonctionnalités
+
+- **Aperçu du rapport Sites Optimizer Insights (accès anticipé)** — Les utilisateurs peuvent ouvrir un rapport depuis l’Accueil pour examiner d’autres opportunités d’optimisation, classées par valeur annuelle prévue, avec des indicateurs de priorité clairs et des résumés de valeurs compacts.
+- **Actualisation du contenu** — Comparez le contenu d’origine avec les mises à jour suggérées, modifiez le texte de remplacement et déployez les mises à jour éligibles après une vérification de l’accès en modification. Passez en revue les suggestions ignorées et les mises à jour déployées dans les onglets dédiés.
+- **Suivi de la progression des problèmes (accès anticipé)** — Effectuez le suivi des problèmes restants et résolus avec la progression globale et les répartitions par catégorie. Les totaux restent stables lorsque vous changez de type d’opportunité.
+
+### Améliorations
+
+- **Accès au profil de site** — Le profil de site et son architecture, le rendu côté client, l&#39;insertion de contenu et les vues de résolution d&#39;image sont désormais disponibles pour les sites AEM as a Cloud Service et Edge Delivery Services, sous réserve des autorisations d&#39;accès.
+- **Révision du déploiement du texte de remplacement** — Examinez les modifications de contenu spécifiques prévues pour chaque correctif de texte de remplacement sélectionné avant le déploiement, y compris les modifications des champs, des ressources et de l’héritage concernés, le cas échéant.
+- **Organisation de correctifs d’étiquettes ARIA (accès anticipé)** — Concentrez-vous sur les étiquettes prêtes à être corrigées, distinguez les problèmes nécessitant un développeur et développez des lignes compactes pour passer en revue les correctifs de code déjà confirmés en direct.
+- **Déploiement de Call-to-action dans AEM Multi-Site Manager (accès anticipé)** — Lors du déploiement d’un correctif pour un call to action manquant en amont, choisissez la page source ou la copie locale et passez en revue les conséquences d’héritage et les autorisations de la cible.
+- **Disponibilité des paramètres de contrôle en amont** — Les paramètres affichent désormais uniquement les audits de contrôle en amont activés pour le site sélectionné, ce qui vous permet de vous concentrer sur les vérifications qui s’exécuteront.
+- **Demandes d&#39;accès complet à l&#39;agent personnel** — Les utilisateurs d&#39;essai peuvent demander un accès complet à l&#39;optimisation de l&#39;agent personnel même après avoir contacté le service commercial au sujet d&#39;une autre fonctionnalité, et voir qui a demandé l&#39;accès et quand.
+
+### Correctifs
+
+- Le trafic de l’agent personnel conserve désormais les mesures des jours complets du journal lorsque d’autres jours sont incomplets, identifie les jours exclus et rend les avertissements de données accessibles en cliquant, appuyant ou à l’aide du clavier.
+- Personal Agent Optimization masque désormais le trafic lorsqu’il ne comporte aucune mesure ou autre activité prise en charge à afficher, en mettant l’accent sur la Préparation.
+- Les liens vers la documentation du Centre d’aide et les notes de mise à jour s’ouvrent désormais dans la langue sélectionnée lorsqu’Experience League le prend en charge.
+- Les libellés de statut de la portée d’audit ne sont plus tronqués.
+
+## 23-29 Novembre 2026 {#november-23-29-2026}
+
+### Nouvelles fonctionnalités
+
+- **Vérification gratuite de l&#39;agent personnel** — Les utilisateurs de la version d&#39;essai peuvent consulter les vérifications de site sélectionnées et le résultat de la tâche d&#39;un agent personnel, avec des indicateurs clairs de ce que l&#39;accès complet déverrouille. La progression et les résultats sont automatiquement mis à jour pendant l’exécution de la vérification.
+
+### Améliorations
+
+- **Exploration des rapports d’accessibilité (accès anticipé)** — Explorez toutes les pages auditées, examinez les résultats au niveau de l’élément, exportez les détails des problèmes et examinez les explications des modifications apportées aux rapports d’accessibilité mis à jour. Les conseils des graphiques de tendances distinguent les modifications des pages auditées des modifications des problèmes des pages comparables.
+- **Modification de tâches de l&#39;agent personnel (accès anticipé)** — Les conseils sur la durée de la tâche et les notifications sur les modifications en conflit vous aident à enregistrer les tâches que le prochain test de préparation peut utiliser.
+- **Détails de recherche de l’agent personnel (accès anticipé)** — Les détails de l’exécution de la préparation répertorient désormais les recherches effectuées sur votre site avec les recherches web, le cas échéant.
+- **Conseils sur les correctifs de code Core Web Vitals** — Les correctifs de code portent désormais un libellé **Beta** avec des conseils pour les examiner avec vos développeurs et développeuses et les tester en dehors de la production avant le déploiement.
+- **Zones d’opportunités sans nouveaux problèmes** — Les clients payants peuvent consulter les zones d’opportunités sans nouvelles optimisations au lieu de voir ces zones disparaître de la liste.
+- **Conseils sur la taille des billets Jira** — Avant de créer un ticket, vérifiez si sa description dépasse la limite Jira et s’il faut raccourcir les descriptions ou sélectionner moins d’événements.
+- **Vérification de la portée des paramètres de contrôle en amont** — Vérifiez les paramètres spécifiques au site ainsi que les paramètres d’organisation hérités, modifiez les portées autorisées dans les boîtes de dialogue de modification et identifiez les ajouts non enregistrés.
+
+### Correctifs
+
+- **Marquer comme déployé** met maintenant à jour les suggestions éligibles qui étaient auparavant inchangées après l’action, et les correctifs manuellement terminés sont correctement identifiés dans les vues déployées et les exportations.
+- La couverture d’audit dans les paramètres se charge désormais lorsque les résultats d’audit incluent uniquement une date de dernière exécution et ne répertorie plus les vérifications d’en-têtes obsolètes.
+- Les descriptions de la couverture d’audit indiquent désormais clairement que les audits s’exécutent automatiquement selon un planning récurrent et dépendent de sources de données connectées.
+- Personal Agent Optimization ne vous demande plus de connecter les journaux déjà connectés.
+- Personal Agent Traffic ne compte plus les redirections comme des requêtes de page réussies, identifie les pages d’erreur 404 détectées et clarifie quels contrôles de protocole sont exclus des totaux des pages.
+- Personal Agent Traffic explique désormais que les demandes d’agent non signées peuvent entraîner un sous-comptage plutôt que de suggérer que toutes les visites sont manquantes.
+- Le trafic des agents personnels conserve les dernières mesures de journal complet disponibles lorsque les journaux plus récents n&#39;ont pas été lus, avec des dates qui indiquent clairement leur âge.
+- Les rapports sur l’accessibilité utilisent désormais la portée réelle de la page contrôlée et évitent d’afficher un pourcentage de modification lorsque les périodes de création de rapports ne sont pas comparables.
+- Les liens des rapports d’accessibilité identifient clairement les correctifs de texte de remplacement et de contraste des couleurs, et les annotations des graphiques de tendances ne sont plus coupées sur les bords du graphique.
+- Les opportunités d’accessibilité indiquent désormais correctement si leurs problèmes contribuent au rapport sur l’accessibilité.
+- Les avertissements de déploiement Texte de remplacement ne chevauchent plus leurs en-têtes ou ne répètent plus les conseils d’autorisation.
+- Les listes d’opportunités d’évaluation ne font plus de publicité pour les contrôles de taux de clic publicitaire obsolètes en tant que fonctionnalités verrouillées.
+
+## 16-22 Novembre 2026 {#november-16-22-2026}
 
 ### Nouvelles fonctionnalités
 
@@ -31,6 +86,8 @@ Les fonctionnalités marquées **(Accès anticipé)** sont disponibles sur deman
 - **Taux de conversion du trafic payant (accès anticipé)** — Consultez les taux de conversion Adobe Analytics par page dans le rapport Trafic payant et son exportation au format CSV lorsque les données de conversion sont disponibles pour la période sélectionnée.
 - **Informations d’évaluation** — Les cartes de mesures d’évaluation s’adaptent désormais aux écrans plus petits et expliquent que la mise à niveau débloque des informations supplémentaires sur l’accessibilité et l’intégrité du site.
 - **Connexion à Jira Cloud** — Les paramètres identifient désormais explicitement Jira Cloud dans la carte de connexion et l’action, clarifiant quel service Jira vous pouvez connecter.
+- **Déploiement des libellés ARIA** — Déployez les correctifs de libellés ARIA éligibles et vérifiés sur l’auteur AEM à partir de l’opportunité d’accessibilité au lieu d’appliquer chaque libellé manuellement.
+- **Détails de la tâche de trafic d’agent personnel (accès anticipé)** — Examinez les tâches dans une seule liste avec les pages visitées par les agents et les erreurs qu’ils ont rencontrées, ainsi que des chemins de page plus clairs et des données de page supérieure provenant des journaux de trafic complets, le cas échéant.
 
 ### Correctifs
 
@@ -40,6 +97,11 @@ Les fonctionnalités marquées **(Accès anticipé)** sont disponibles sur deman
 - Les correctifs de code d’accessibilité confirmés en direct affichent désormais **En direct** au lieu de **Prêt pour le correctif** et ne vous demandent plus de confirmer à nouveau le déploiement.
 - Le texte de remplacement **Détails** n’affiche plus les contrôles de sélection ou d’action en masse lorsque ni les correctifs automatiques ni la création de ticket Jira ne sont disponibles.
 - Le nombre de mosaïques de profils de site n’inclut plus le mot anglais « of » lorsqu’une autre langue est sélectionnée.
+- Les dates **Dernière explorée** s’affichent désormais correctement dans toutes les langues dans Core Web Vitals, le rapport d’accessibilité pour bureau et l’analyse du trafic payant.
+- Les libellés de problème de métadonnées dans la révision du déploiement de Multi-Site Manager AEM utilisent désormais la langue sélectionnée et encapsulent sans chevaucher les informations adjacentes.
+- Le déploiement des liens retour rompus explique désormais systématiquement les exigences de mise à niveau ou bloque le déploiement lorsque la configuration du site est incomplète.
+- Les boutons **Déployer** désactivés dans les tableaux d’opportunités d’évaluation expliquent désormais pourquoi le déploiement n’est pas disponible.
+- Les filtres de texte de remplacement distinguent désormais le texte de remplacement manquant du texte de remplacement vide. De plus, les messages à état vide décrivent correctement l’onglet sélectionné.
 
 ## 9-15 Novembre 2026 {#november-9-15-2026}
 
