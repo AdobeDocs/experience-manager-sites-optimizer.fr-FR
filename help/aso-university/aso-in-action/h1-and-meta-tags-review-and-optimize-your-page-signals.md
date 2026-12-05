@@ -17,7 +17,7 @@ ht-degree: 0%
 
 Par **Angel Wu**, stratège de contenu SEO/GEO
 
->[!VIDEO](https://video.tv.adobe.com/v/3508901/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3508903/?captions=fre_fr&learn=on){transcript=true}
 
 Regardez la leçon, puis utilisez l’article ci-dessous pour passer en revue le workflow. La procédure pas à pas utilise des données d’exemple Frescopa Coffee préparées et un déploiement simulé localement.
 
