@@ -143,7 +143,7 @@ AEM Sites Optimizer peut détecter les problèmes d’accessibilité sur votre s
 
 ### Opportunité des problèmes d’accessibilité
 
-L’opportunité [Problèmes d’accessibilité](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues) répertorie chaque problème avec ses directives WCAG, son impact sur les utilisateurs, les éléments défaillants et leur emplacement sur la page. Les suggestions générées par l’IA apparaissent sous **Comment résoudre le problème**. Le déploiement automatique des correctifs nécessite Sites Optimizer Ultimate ; dans le cas contraire, **Demander l’approbation** en informe l’administrateur de votre site AEM. Consultez la documentation actuelle pour connaître les exigences de votre site avant d’appliquer des modifications.
+L’opportunité [Problèmes d’accessibilité](https://experienceleague.adobe.com/fr/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues) répertorie chaque problème avec ses directives WCAG, son impact sur les utilisateurs, les éléments défaillants et leur emplacement sur la page. Les suggestions générées par l’IA apparaissent sous **Comment résoudre le problème**. Le déploiement automatique des correctifs nécessite Sites Optimizer Ultimate ; dans le cas contraire, **Demander l’approbation** en informe l’administrateur de votre site AEM. Consultez la documentation actuelle pour connaître les exigences de votre site avant d’appliquer des modifications.
 
 ## Questions fréquentes {#faq}
 
@@ -157,8 +157,8 @@ Non. L’accessibilité supprime les obstacles courants, tels que les boutons sa
 
 ## Documentation connexe {#related-documentation}
 
-* [Commencer avec AEM Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [Opportunité des problèmes d’accessibilité](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
+* [Commencer avec AEM Sites Optimizer](https://experienceleague.adobe.com/fr/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [Opportunité des problèmes d’accessibilité](https://experienceleague.adobe.com/fr/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
 * [Web Content Accessibility Guidelines (WCAG) 2.1](https://www.w3.org/TR/WCAG21/)
 * [Documentation OpenAI destinée aux développeurs : accès aux agents](https://developers.openai.com/commerce/agent-access)
 * [Qu&#39;est-ce que Poppy : le protocole de l&#39;agent personnel ?](what-is-poppy-the-personal-agent-protocol.md)

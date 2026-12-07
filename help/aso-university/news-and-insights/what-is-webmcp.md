@@ -218,7 +218,7 @@ les formulaires, où un outil permet à un agent personnel d’économiser de no
 * [Explorateur WebMCP, W3C Web Machine Learning Community Group](https://github.com/webmachinelearning/webmcp)
 * [WebMCP, Chrome pour les développeurs](https://developer.chrome.com/docs/ai/webmcp)
 * [Outils de site, ChatGPT Apprendre](https://learn.chatgpt.com/docs/webmcp)
-* [Opportunité relative aux problèmes d’accessibilité, AEM Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
+* [Opportunité relative aux problèmes d’accessibilité, AEM Sites Optimizer](https://experienceleague.adobe.com/fr/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
 
 ## À propos de l’auteur
 
