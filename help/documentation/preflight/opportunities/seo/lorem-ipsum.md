@@ -5,14 +5,18 @@ badgePreflightSEO: label="Contrôle en amont - SEO" type="Caution" url="../seo.m
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '375'
+source-wordcount: '448'
 ht-degree: 1%
 ---
 # Contrôle en amont - contrôle Lorem ipsum
 
 L’audit **Lorem ipsum** détecte le texte d’espace réservé qui a été laissé dans le contenu de votre page.
+
+>[!NOTE]
+>
+>L’audit Lorem ipsum est en cours d’obsolescence. Utilisez plutôt l’audit de recherche de [Terme](./term-search.md). La recherche de termes doit être activée pour votre site avant de l’utiliser. Configurez `lorem ipsum` comme terme de recherche pour continuer à rechercher cette expression d’espace réservé. Bien que les deux audits soient activés, chaque emplacement correspondant est signalé sous **Lorem ipsum** et **Recherche de termes**, jusqu’à ce que l’audit Lorem ipsum soit supprimé.
 
 ## Pourquoi est-ce important ?
 
@@ -37,7 +41,7 @@ L&#39;audit recherche l&#39;expression « lorem ipsum » dans toute combinaison 
 
 ## Limites connues
 
-* **Seul « lorem ipsum » :** aucun autre texte d&#39;espace réservé, tel que « TBD » ou autres mots de remplissage latins sans « lorem ipsum », n&#39;est détecté.
+* **Seul « lorem ipsum » :** aucun autre texte d&#39;espace réservé, tel que « TBD » ou autres mots de remplissage latins sans « lorem ipsum », n&#39;est détecté. Pour rechercher les mots et expressions configurés, utilisez l&#39;audit de recherche de [Terme](./term-search.md).
 * **La mise en surbrillance de la page :** n&#39;est pas disponible pour le titre de la page ou les métadonnées, car elles n&#39;apparaissent pas sur la page. Utilisez **Détails** et la zone **Élément** pour rechercher le texte.
 
 ## Comment résoudre
