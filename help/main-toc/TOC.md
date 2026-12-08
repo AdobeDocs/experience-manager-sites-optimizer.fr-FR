@@ -2,9 +2,9 @@
 user-guide-title: Experience Manager Sites Optimizer
 breadcrumb-title: AEM Sites Optimizer
 user-guide-description: Voici une description du guide d’utilisation qui s’affichera sur la page de destination.
-source-git-commit: a5675957ff4ff7d7097d4c301c991a529fb43010
+source-git-commit: d6cc75602d87ab6dd48ec623ba85b8f0cfe7da2a
 workflow-type: tm+mt
-source-wordcount: '150'
+source-wordcount: '169'
 ht-degree: 92%
 ---
 
@@ -60,6 +60,13 @@ ht-degree: 92%
         + Accessibilité{#preflight-accessibility}
           + [Vue d’ensemble](/help/documentation/preflight/opportunities/accessibility.md)
           + [Texte alternatif](/help/documentation/preflight/opportunities/accessibility/alt-text.md)
+          + [Étiquettes ARIA](/help/documentation/preflight/opportunities/accessibility/aria-labels.md)
+          + [Contraste des couleurs](/help/documentation/preflight/opportunities/accessibility/color-contrast.md)
+          + [Accès au clavier](/help/documentation/preflight/opportunities/accessibility/keyboard-access.md)
+          + [Langue et titre de la page](/help/documentation/preflight/opportunities/accessibility/page-language-and-title.md)
+          + [Tables de données](/help/documentation/preflight/opportunities/accessibility/data-tables.md)
+          + [Médias et mouvement](/help/documentation/preflight/opportunities/accessibility/media-and-motion.md)
+          + [Espacement et taille cible](/help/documentation/preflight/opportunities/accessibility/spacing-and-target-size.md)
         + SEO{#preflight-seo}
           + [Vue d’ensemble](/help/documentation/preflight/opportunities/seo.md)
           + [Métadonnées](/help/documentation/preflight/opportunities/seo/metatags.md)

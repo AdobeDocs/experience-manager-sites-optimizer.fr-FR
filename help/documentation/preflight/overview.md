@@ -10,9 +10,9 @@ topic_v2:
     internal-label: Metadata
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 59c097682899889aa2a5d76333f80cc58e28ff1e
+source-git-commit: d6cc75602d87ab6dd48ec623ba85b8f0cfe7da2a
 workflow-type: tm+mt
-source-wordcount: '389'
+source-wordcount: '391'
 ht-degree: 48%
 ---
 # Contrôle en amont AEM Sites Optimizer
@@ -21,11 +21,11 @@ ht-degree: 48%
 
 >[!NOTE]
 >
->À compter de [AEM 2026.7.0 (version 27083)](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-7-0#release-27083) le contrôle en amont est intégré à la barre d’outils de l’éditeur de page d’AEM Sites. Voir [Configuration du contrôle en amont](./setup.md) pour plus d’informations.
+>À compter de [AEM 2026.7.0 (version 27083)](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-7-0#release-27083), le contrôle en amont est intégré à la barre d’outils de l’éditeur de page d’AEM Sites. Voir [Configuration du contrôle en amont](./setup.md) pour plus de détails.
 
 Le contrôle en amont dans AEM Sites Optimizer vous permet de valider et d’optimiser les pages avant leur mise en ligne en analysant le contenu et la structure et en faisant apparaître les opportunités avec des recommandations exploitables. Il est conçu pour les auteurs et autrices, les responsables marketing et les développeurs et développeuses qui souhaitent s’assurer que les pages sont de haute qualité, performantes et prêtes à être publiées, tout en réduisant les retouches.
 
-Démarrez le contrôle en amont à partir de votre environnement de création et sélectionnez **Analyser la page** pour exécuter ses audits. Un audit évalue un aspect de votre page, tel que ses métadonnées ou sa structure d’en-tête, et le contrôle en amont regroupe les audits associés dans des catégories, telles que **SEO** et **Accessibilité**. Le contrôle en amont indique ensuite le pourcentage d’audits réussis pour la page, ainsi que les opportunités détectées, les éléments spécifiques que vous pouvez améliorer, chacun avec une recommandation exploitable.
+Démarrez le contrôle en amont à partir de votre environnement de création et sélectionnez **Analyser la page** pour exécuter ses audits. Un audit évalue un aspect de votre page, tel que ses métadonnées, sa structure d’en-tête ou son contraste des couleurs, et le contrôle en amont regroupe les audits associés dans des catégories, telles que **SEO** et **Accessibilité**. Le contrôle en amont indique ensuite le pourcentage d’audits réussis pour la page, ainsi que les opportunités détectées, les éléments spécifiques que vous pouvez améliorer, chacun avec une recommandation exploitable.
 
 ## Commencer avec le contrôle en amont
 
