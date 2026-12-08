@@ -5,9 +5,9 @@ badgePreflightSEO: label="Contrôle en amont - SEO" type="Caution" url="./seo.md
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '228'
+source-wordcount: '244'
 ht-degree: 0%
 ---
 # Contrôle en amont - audits d’optimisation du moteur de recherche (SEO)
@@ -27,5 +27,6 @@ La catégorie SEO comprend les audits suivants :
 * [Canonique](./seo/canonical.md) - Vérifie le lien canonique de la page.
 * [Taille du corps](./seo/body-size.md) - Vérifie la quantité de contenu du corps sur la page.
 * [Lorem ipsum](./seo/lorem-ipsum.md) - Détecte le texte d’espace réservé restant dans le contenu.
+* [Recherche à terme](./seo/term-search.md) : recherche les mots et expressions configurés pour votre organisation ou votre site, avec les remplacements recommandés facultatifs.
 
 Certains de ces audits comportent des paramètres que vous pouvez modifier pour votre site, tels que les liens à ignorer. Voir [Paramètres de contrôle en amont](../audit-settings.md).

@@ -4,9 +4,9 @@ description: Découvrez comment configurer les audits de contrôle en amont pour
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '2010'
+source-wordcount: '2412'
 ht-degree: 1%
 ---
 # Paramètres de contrôle en amont
@@ -21,6 +21,7 @@ Les audits suivants comportent des paramètres :
 |---|---|---|
 | [Liens Externes](./opportunities/seo/external-links.md) | **Domaines à ignorer** | Les liens vers ces domaines et leurs sous-domaines ne sont pas vérifiés ni signalés. |
 | [Liens Internes](./opportunities/seo/internal-links.md) | **URL à ignorer** | Les liens qui correspondent à ces entrées ne sont ni vérifiés, ni comptabilisés, ni signalés. |
+| [Recherche de terme](./opportunities/seo/term-search.md) | **Termes de recherche** | Recherche les mots et expressions configurés, avec les remplacements recommandés facultatifs. |
 
 ## Ouvrir les paramètres de contrôle en amont
 
@@ -59,6 +60,7 @@ https://experience.adobe.com/#/@<org>/sites-optimizer/sites/<site id>/settings/p
 |---|---|
 | Liens externes | `external-links-preflight` |
 | Liens internes | `internal-links-preflight` |
+| **Recherche de terme** | `term-search` |
 
 Sans le paramètre `audit`, la page s’ouvre avec tous les audits réduits. Cela se produit également lorsque la valeur ne figure pas dans le tableau ou lorsque l’audit ne s’exécute pas pour le site. Dans ce cas, la page supprime également le paramètre de l’URL.
 
@@ -96,9 +98,13 @@ La page affiche les entrées des deux listes dans un seul tableau. La colonne **
 
 La colonne suivante, nommée en fonction du paramètre, telle que **URL à ignorer**, affiche l&#39;entrée. Si vous pouvez modifier l’entrée, sa ligne contient également les boutons Modifier et Supprimer.
 
+Pour les **domaines à ignorer** et les **URL à ignorer**, les règles suivantes s&#39;appliquent :
+
 * Une entrée pour ce site ne peut pas répéter une entrée d&#39;organisation, car l&#39;entrée d&#39;organisation s&#39;applique déjà à ce site. La page affiche **Cette entrée s&#39;applique déjà à l&#39;organisation.**
 * Lorsque vous ajoutez une entrée d’organisation que la liste de ce site contient déjà, la page supprime l’entrée de la liste de ce site et vous le dit. Les listes des autres sites ne changent pas.
 * Une entrée peut se trouver dans les deux listes si elle a été enregistrée dans les deux listes auparavant. Lorsque vous pouvez modifier les paramètres de l’organisation et que vous modifiez cette entrée, la boîte de dialogue commence à **Organisation** et votre modification remplace les deux copies.
+
+**Les termes de recherche** utilisent des colonnes distinctes pour **le texte de recherche** et **le remplacement recommandé**. Une entrée de site peut répéter un terme de recherche d’organisation afin de fournir un remplacement différent pour ce site. Voir [Recherche de termes : Termes de recherche](#term-search-search-terms).
 
 ## Ajouter, modifier et supprimer des entrées
 
@@ -198,3 +204,33 @@ Après avoir ajouté une entrée, la page peut afficher un avis dans sa ligne. U
 La page n’ajoute pas d’entrée déjà couverte par une entrée plus large. Par exemple, `/a` ignore déjà `/a#top` et `https://www.example.com/a`, vous ne pouvez donc pas les ajouter. Pour ignorer uniquement les liens plus étroits, supprimez d’abord l’entrée plus large.
 
 Pour plus d&#39;informations sur l&#39;audit, voir [Audit des liens internes](./opportunities/seo/internal-links.md).
+
+## Recherche de termes : termes de recherche
+
+L’audit de recherche de termes recherche les mots et expressions dans **Termes de recherche** et recommande le remplacement configuré pour chacun d’eux. Les paramètres **Recherche à terme** s’affichent uniquement lorsque l’audit est activé pour le site.
+
+### Ajouter un terme de recherche
+
+1. [Ouvrez les paramètres de contrôle en amont](#open-the-preflight-settings) et développez **Recherche de termes**.
+1. Dans **Termes de recherche**, sélectionnez **Ajouter**.
+1. Entrez **Texte de recherche**, jusqu&#39;à 200 caractères. Ce champ est obligatoire. Les espaces de début et de fin sont supprimés et les espaces consécutifs deviennent un espace unique.
+1. Éventuellement, saisissez un **remplacement recommandé**, jusqu&#39;à 500 caractères. Laissez ce champ vide pour demander aux auteurs de réviser le texte correspondant sans recommander de libellé spécifique.
+1. Si vous pouvez modifier les paramètres de l’organisation, choisissez **S’applique à** : **Ce site** ou **L’organisation**.
+1. Select **Ajouter**, puis **Enregistrer** pour l’audit. Confirmez toute modification à l’échelle de l’organisation lorsque vous y êtes invité.
+
+Chaque liste prend en charge jusqu’à 100 termes. Ainsi, un site peut utiliser jusqu’à 200 termes dans ses listes de sites et d’organisations. Un remplacement recommandé identique au texte de recherche après la normalisation des espaces est rejeté. Un remplacement qui modifie uniquement les majuscules, tel que `tbd` en `TBD`, est autorisé.
+
+### Combinaison des termes de site et d’organisation
+
+L’audit vérifie les termes des deux listes. Le texte de recherche est comparé sans tenir compte de la casse lors de la combinaison d’entrées :
+
+* Un terme de site qui ne figure pas dans la liste d’organisations ajoute un autre terme à vérifier.
+* Une entrée de site avec le même texte de recherche remplace le remplacement recommandé par l&#39;organisation lorsque le site fournit un remplacement.
+* Un remplacement de site vierge conserve le remplacement de l’organisation. Le tableau identifie le remplacement comme hérité.
+* La suppression d’une entrée de site restaure l’entrée d’organisation si elle existe. Cela n&#39;empêche pas la vérification de vérifier la durée de l&#39;organisation.
+
+Utilisez les boutons Modifier et Supprimer pour modifier des entrées existantes, puis sélectionnez **Enregistrer**. Les paramètres s’appliquent à l’exécution de contrôle en amont suivante. Select **Réanalyser** pour vérifier une page avec les termes enregistrés.
+
+Il n&#39;y a pas de conditions intégrées. Si les deux listes sont vides, un audit de recherche de termes activé s’affiche comme réussi car il n’y a rien à rechercher.
+
+Pour obtenir des règles de correspondance et des conseils sur la résolution des résultats, consultez [Audit de recherche à terme](./opportunities/seo/term-search.md).
