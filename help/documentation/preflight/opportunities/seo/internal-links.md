@@ -5,9 +5,9 @@ badgePreflightSEO: label="Contrôle en amont - SEO" type="Caution" url="../seo.m
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
+source-git-commit: b9b85a69fbf835d4e9e3268803f690b53e1d4e6e
 workflow-type: tm+mt
-source-wordcount: '1406'
+source-wordcount: '1621'
 ht-degree: 0%
 ---
 # Contrôle en amont - Audit des liens internes
@@ -22,11 +22,16 @@ Un lien interne rompu est une impasse pour le lecteur et une explore perdue pour
 
 L’audit signale une opportunité pour chaque lien interne présentant l’un des problèmes suivants :
 
-* **Lien rompu :** le lien renvoie une erreur, telle que `Status 403` ou `Status 404`, ou renvoie toujours `Status 500` ou `Status 501` après une nouvelle tentative de contrôle en amont. Un lien qui atteint l’erreur après une redirection est signalé de la même manière.
+* **Lien rompu :** le lien renvoie `Status 404`, `Status 405` ou `Status 410`, ou il redirige dans une boucle ou plus de 20 fois. Un lien qui atteint l’une de ces erreurs après une redirection est signalé de la même manière.
 * **Lien non sécurisé :** le lien utilise `http://` au lieu de `https://`. Lorsque la version sécurisée de la même URL fonctionne, le contrôle en amont l’offre comme suggestion.
 * **URL de l’éditeur :** le lien pointe vers une URL d’éditeur AEM au lieu de la page de contenu. Le lien fonctionne pour vous lors de la création, ce qui le rend facile à manquer, mais chaque visiteur accède à l’interface de création. Le contrôle en amont suggère l’URL de contenu.
 * **Fragment manquant :** le lien pointe vers une ancre, telle que `#pricing`, que la page cible ne possède pas. La page s’ouvre toujours, mais le lecteur ou la lectrice arrive en haut de la page au lieu de la section que vous avez mentionnée, elle est donc moins grave qu’un lien rompu. Si la même ancre est mise en majuscules différemment dans la page, le contrôle en amont suggère l’ancre corrigée. Si la page cible elle-même est rompue, elle est signalée comme un **lien rompu** à la place.
-* **Lien non vérifié :** la vérification a expiré ou a rencontré une erreur réseau, ou le lien a continué à renvoyer `Status 429` (trop de requêtes) ou une erreur serveur autre que `Status 500` ou `Status 501`, telle que `Status 503`. Le contrôle en amont ne peut pas déterminer si le lien fonctionne. Il vous demande donc de vérifier le lien vous-même plutôt que de le signaler comme rompu.
+* **Lien non vérifié :** Le contrôle en amont ne peut pas déterminer si le lien fonctionne. Il vous demande donc de vérifier le lien vous-même plutôt que de le signaler comme rompu. Cela se produit lorsque :
+  * La vérification expire ou rencontre une erreur réseau.
+  * Le lien vous demande de vous connecter : il renvoie `Status 401` ou vous redirige vers la page de connexion.
+  * Le lien renvoie `Status 403` (vous n’avez peut-être pas accès à la page), `Status 429` (trop de requêtes) ou une erreur de serveur, telle que `Status 500` ou `Status 503`.
+  * L’audit est à court de temps avant la fin de la vérification du lien.
+  * Le contrôle en amont ne demande pas le lien, car il n’est pas sûr de le faire, par exemple un lien vers un chemin système AEM tel que `/libs`.
 
 Un lien qui est résolu avec succès n’est pas marqué, même s’il comporte plusieurs redirections en cours de route. Il ne s’agit pas non plus d’un lien qui redirige vers un autre site, car il ne s’agit plus d’un lien interne.
 
@@ -43,11 +48,17 @@ L’audit ignore deux types de liens :
 
 ## Comment les liens sont vérifiés
 
-L’audit vérifie les liens de votre session de création afin qu’ils soient affichés tels que vous les avez connectés. Une page qui n’existe que sur l’instance de création est résolue correctement au lieu d’avoir l’air endommagée. Comme le site est en cours d’exécution et que vous êtes connecté, une erreur telle que `Status 403` ou `Status 500` signale un problème avec la page liée.
+L’audit vérifie les liens de votre session de création afin qu’ils soient affichés tels que vous les avez connectés. Une page qui n’existe que sur l’instance de création est résolue correctement au lieu d’avoir l’air endommagée. Comme le site est en cours d&#39;exécution et que vous êtes connecté, une erreur telle que `Status 404` indique un problème avec la page liée.
+
+Les liens vers la page que vous modifiez, y compris les liens vers une section de la même page, sont comparés à la page telle qu’elle a été capturée par le contrôle en amont. Le contrôle en amont ne charge plus la page. Sur un site d’éditeur universel, un lien vers la page qui comporte une entrée dans la feuille de redirections suit cette redirection à la place.
 
 Les liens que le vérificateur de liens d’AEM a déjà marqués comme non valides sont inclus dans l’audit, même si l’éditeur supprime le lien cliquable de la page. Ils sont ensuite revérifiés au lieu d’être acceptés en confiance, de sorte qu’un lien qui a commencé à fonctionner depuis n’est pas signalé.
 
-Lorsqu&#39;une vérification expire, atteint une erreur réseau ou renvoie `Status 429` ou une erreur de serveur, le contrôle en amont tente à nouveau d&#39;établir la liaison jusqu&#39;à deux fois. Aucun lien qui fonctionne lors d’une nouvelle tentative n’est signalé.
+Chaque lien prend jusqu’à 30 secondes. Une vérification qui expire n’est pas reprise. Une vérification qui atteint une erreur réseau ou une erreur de serveur est retentée une fois. Aucun lien qui fonctionne lors de la nouvelle tentative n’est signalé.
+
+Un lien que le contrôle en amont ne peut pas vérifier n’arrête pas l’audit. Rapports de contrôle en amont qui lient comme non vérifiés et vérifie les autres. L’audit ne peut pas être terminé lorsque votre session de connexion n’est plus valide, par exemple lorsque chaque lien auquel l’instance d’auteur a répondu vous demandait de vous connecter. Voir [Audits qui n&#39;ont pas pu être effectués](../../audit-results.md#audits-that-could-not-be-completed).
+
+Sur un site lent, l’audit peut prendre plusieurs minutes. Si l’audit est à court de temps, les liens qu’il a déjà vérifiés conservent leurs résultats. Les liens qu’il n’a pas fini de vérifier sont signalés comme non vérifiés, et non comme réussis.
 
 Une opportunité est signalée pour chaque emplacement où un lien s’affiche. Ainsi, un lien incorrect utilisé à trois endroits vous donne trois instances à corriger, chacune mettant en surbrillance sa propre place sur la page. Lorsque l’un de ces emplacements présente plusieurs problèmes, le contrôle en amont les présente ensemble sur une seule carte.
 
