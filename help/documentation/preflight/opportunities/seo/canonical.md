@@ -5,9 +5,9 @@ badgePreflightSEO: label="Contrôle en amont - SEO" type="Caution" url="../seo.m
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: 1d3d299266bed96d5160a86345804232b1aa8f3e
 workflow-type: tm+mt
-source-wordcount: '574'
+source-wordcount: '585'
 ht-degree: 0%
 ---
 # Contrôle en amont - Audit canonique
@@ -26,7 +26,7 @@ L&#39;audit recherche des problèmes dans trois domaines :
 
 * **Si la page comporte un lien canonique :** le lien canonique est manquant ou la page en comporte plusieurs. Plusieurs liens canoniques pointant vers des URL différentes sont signalés séparément, car les moteurs de recherche peuvent tous les ignorer.
 * **Si la balise est configurée correctement :** la balise se trouve en dehors de `<head>`, n’a pas d’attribut `href` ou est vide, ou possède un attribut tel que `hreflang`, `media` ou `type` qui peut entraîner son ignorance par les moteurs de recherche.
-* **Si l’URL est correcte :** l’URL canonique est relative et non absolue, contient des lettres majuscules dans le chemin d’accès ou la chaîne de requête, utilise `http://` au lieu de `https://` ou pointe vers une page différente de celle que vous modifiez.
+* **Si l&#39;URL est correcte :** l&#39;URL canonique n&#39;est pas une URL de page web (par exemple un lien `mailto:` ou `javascript:`), diffère de l&#39;URL de la page uniquement en cas de lettre, utilise `http://` au lieu de `https://` ou pointe vers une autre page que celle que vous modifiez.
 
 ## Comparaison de l’URL canonique
 
@@ -39,4 +39,4 @@ Le contrôle en amont s’exécute sur les pages d’aperçu, dont l’hôte est
 
 ## Comment résoudre
 
-Lorsque l&#39;audit trouve des opportunités, chacune d&#39;elles décrit le problème et le changement recommandé. Dans la plupart des cas, la page doit comporter exactement un lien canonique, dans le `<head>`, avec une URL `https://` absolue avec un chemin d’accès en minuscules qui pointe vers la page elle-même. Si la page pointe intentionnellement vers une autre page en tant que version canonique, par exemple un doublon ou une copie pour imprimante, vous pouvez la laisser telle quelle. L&#39;audit le signalera quand même. Pour savoir comment examiner et résoudre les opportunités, consultez [Résultats d’audit dans le contrôle en amont](../../audit-results.md).
+Lorsque l&#39;audit trouve des opportunités, chacune d&#39;elles décrit le problème et le changement recommandé. Dans la plupart des cas, la page doit comporter exactement un lien canonique, dans le `<head>`, avec une URL `https://` absolue qui pointe vers la page elle-même et utilise la même casse de lettre que l’URL de la page. Si la page pointe intentionnellement vers une autre page en tant que version canonique, par exemple un doublon ou une copie pour imprimante, vous pouvez la laisser telle quelle. L&#39;audit le signalera quand même. Pour savoir comment examiner et résoudre les opportunités, consultez [Résultats d’audit dans le contrôle en amont](../../audit-results.md).
