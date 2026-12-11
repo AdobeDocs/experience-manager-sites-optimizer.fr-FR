@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 62db8d01393546fd61d7e7307f7fa1d9a5fa07bf
+source-git-commit: 82dab18ce2ef5c3886ef134ad93f639a9c99c9ae
 workflow-type: tm+mt
-source-wordcount: '6220'
+source-wordcount: '6715'
 ht-degree: 1%
 ---
 
@@ -19,13 +19,35 @@ Cette page présente les dernières mises à jour, les nouvelles fonctionnalité
 
 Les fonctionnalités marquées **(Accès anticipé)** sont disponibles sur demande. Contactez votre équipe de compte ou l’ingénieur du succès client pour les activer pour votre organisation.
 
-## 30 Novembre Au 2 Décembre 2026 {#november-30-december-2-2026}
+## 7-9 Décembre 2026 {#december-7-9-2026}
+
+### Améliorations
+
+- **Classification des problèmes d&#39;accessibilité** — Identifiez les bonnes pratiques et les problèmes nécessitant une révision manuelle lorsque ces résultats sont disponibles, avec des libellés cohérents dans les détails des problèmes, les rapports et les exportations.
+- **Détails de validation des libellés ARIA** — Avant le déploiement, vérifiez quand les libellés proposés ont été vérifiés sur votre site sans le modifier, plutôt que sur une copie.
+- **Couverture du trafic de l&#39;agent personnel (accès anticipé)** — Vérifiez le trafic de l&#39;agent Claude lorsqu&#39;il est disponible et vérifiez quand le comptage a commencé, sans considérer les jours non mesurés précédents comme du trafic nul.
+- **Comptabilisation du trafic du protocole de l&#39;agent personnel (accès anticipé)** — Les totaux de trafic, les taux de succès et les détails du graphique incluent désormais les vérifications de fichier de protocole des agents lorsque ces demandes sont comptabilisées, avec des explications lorsque seuls certains contrôles d&#39;agents contribuent.
+
+### Correctifs
+
+- Actions de **vue** restaurées pour la politique de sécurité du contenu, les autorisations de site web, les vulnérabilités de site web et les problèmes de script entre sites.
+- Les résultats des autorisations dans le rapport d’informations présentent désormais les utilisateurs affectés, les chemins d’accès et les autorisations recommandées, tandis que les résultats de la politique de sécurité du contenu et de Core Web Vitals présentent des recommandations plus claires.
+- Les projets contenant uniquement des sites auxquels vous ne pouvez plus accéder sont maintenant masqués avant l’ouverture du sélecteur de projets ou la sélection d’une valeur par défaut.
+- Une erreur temporaire de connexion ou de serveur ne supprime plus un élément de navigation Optimisation de l’agent personnel disponible pour le reste de la session.
+- La préparation de l’agent personnel conserve les vérifications lorsqu’un site ne peut pas être atteint et distingue les problèmes de connexion ou de certificat des dépassements de délai et des requêtes bloquées.
+- La préparation de l’agent personnel n’affiche plus de dates de prochain test non confirmées ou promet un planning de test hebdomadaire.
+- Personal Agent Optimization garde le trafic masqué lorsqu’aucune activité prise en charge n’est disponible et affiche ses onglets sans modifier la sélection après le chargement. Les vues de tâches, les filtres et les détails de déploiement n’entraînent plus de sauts de page ou d’espaces vides importants.
+- Les en-têtes des vérifications du site de l’agent personnel et le nombre de vérifications bloquées restent désormais lisibles à faible largeur.
+- Le trafic des agents personnels conserve désormais toute la période de journal disponible lorsqu’une source échantillonnée n’ajoute aucun agent mesuré, au lieu de raccourcir inutilement la fenêtre de création de rapports.
+
+## 30 Novembre Au 6 Décembre 2026 {#november-30-december-6-2026}
 
 ### Nouvelles fonctionnalités
 
 - **Aperçu du rapport Sites Optimizer Insights (accès anticipé)** — Les utilisateurs peuvent ouvrir un rapport depuis l’Accueil pour examiner d’autres opportunités d’optimisation, classées par valeur annuelle prévue, avec des indicateurs de priorité clairs et des résumés de valeurs compacts.
 - **Actualisation du contenu** — Comparez le contenu d’origine avec les mises à jour suggérées, modifiez le texte de remplacement et déployez les mises à jour éligibles après une vérification de l’accès en modification. Passez en revue les suggestions ignorées et les mises à jour déployées dans les onglets dédiés.
 - **Suivi de la progression des problèmes (accès anticipé)** — Effectuez le suivi des problèmes restants et résolus avec la progression globale et les répartitions par catégorie. Les totaux restent stables lorsque vous changez de type d’opportunité.
+- **Visite guidée du déploiement Backlinks rompus (accès anticipé)** — Suivez une présentation interactive de la sélection des correctifs, de la révision des emplacements où le déploiement écrit des modifications et de la recherche de correctifs déployés.
 
 ### Améliorations
 
@@ -35,11 +57,18 @@ Les fonctionnalités marquées **(Accès anticipé)** sont disponibles sur deman
 - **Déploiement de Call-to-action dans AEM Multi-Site Manager (accès anticipé)** — Lors du déploiement d’un correctif pour un call to action manquant en amont, choisissez la page source ou la copie locale et passez en revue les conséquences d’héritage et les autorisations de la cible.
 - **Disponibilité des paramètres de contrôle en amont** — Les paramètres affichent désormais uniquement les audits de contrôle en amont activés pour le site sélectionné, ce qui vous permet de vous concentrer sur les vérifications qui s’exécuteront.
 - **Demandes d&#39;accès complet à l&#39;agent personnel** — Les utilisateurs d&#39;essai peuvent demander un accès complet à l&#39;optimisation de l&#39;agent personnel même après avoir contacté le service commercial au sujet d&#39;une autre fonctionnalité, et voir qui a demandé l&#39;accès et quand.
+- **Révision des correctifs d&#39;agent personnel (accès anticipé)** — Ouvrez l&#39;opportunité pertinente à partir d&#39;un résultat de préparation et vérifiez si des suggestions s&#39;appliquent à ses pages, à d&#39;autres pages ou à des correctifs en attente d&#39;un nouveau test.
+- **Conseils de correction des agents personnels (accès anticipé)** — Obtenez des conseils spécifiques sur les obstacles au consentement des cookies et le contenu que les agents ne peuvent pas lire sans JavaScript.
+- **Diagnostics du protocole de l&#39;agent personnel (accès anticipé)** — Identifiez l&#39;adresse du fichier de protocole qui a échoué et l&#39;endroit où une redirection a envoyé la demande.
+- **Contrôles de préparation bloqués (accès anticipé)** — Distinguer les contrôles refusés par votre site des contrôles qui n’ont pas été exécutés, avec des détails pour aider à résoudre le problème d’accès.
 
 ### Correctifs
 
 - Le trafic de l’agent personnel conserve désormais les mesures des jours complets du journal lorsque d’autres jours sont incomplets, identifie les jours exclus et rend les avertissements de données accessibles en cliquant, appuyant ou à l’aide du clavier.
-- Personal Agent Optimization masque désormais le trafic lorsqu’il ne comporte aucune mesure ou autre activité prise en charge à afficher, en mettant l’accent sur la Préparation.
+- Le trafic des agents personnels ne signale plus de tendance à la hausse ou à la baisse liée à une seule journée exceptionnellement chargée et explique quand il y a trop peu de visites disponibles pour montrer le chemin d&#39;une tâche.
+- Les correctifs de lien retour rompu éligibles ne sont plus incorrectement bloqués du déploiement vers Dispatcher.
+- Les pages des sites d’un projet ne disparaissent plus derrière un écran de chargement lorsque la liste des projets est actualisée.
+- Les modifications d’actualisation du contenu s’ouvrent maintenant à nouveau avec le texte enregistré actuel, évitent les faux avertissements de conflit et restaurent correctement la réécriture de l’IA lorsque vous annulez une modification.
 - Les liens vers la documentation du Centre d’aide et les notes de mise à jour s’ouvrent désormais dans la langue sélectionnée lorsqu’Experience League le prend en charge.
 - Les libellés de statut de la portée d’audit ne sont plus tronqués.
 
@@ -337,7 +366,7 @@ Les fonctionnalités marquées **(Accès anticipé)** sont disponibles sur deman
 - **Contrôles de liste d’opportunités** — Filtrez et triez les opportunités par URL, statut marqué, priorité ou récence, enregistrez les vues dans l’URL pour le partage et exportez les données de suggestion au format CSV.
 - **Contrôles de workflow de suggestions** — Modifiez les suggestions générées par l’IA avant le déploiement, ignorez les suggestions individuelles, ignorez les opportunités terminées et restaurez les opportunités ignorées lorsqu’elles redeviennent pertinentes.
 - **Historique de déploiement** — Examinez l&#39;historique de déploiement par date, distinguez les déploiements automatiques des modifications marquées comme déployées manuellement et suivez les liens de demande d&#39;extraction pour les correctifs basés sur du code.
-- **Intégrations de marque et Slack** — Sélectionnez une marque Adobe GenStudio pour la génération de contenu sur la marque et partagez les mises à jour d’optimisation pertinentes avec un canal Slack configuré.
+- **Intégrations de marque et Slack** — Select une marque Adobe GenStudio pour la génération de contenu sur la marque et le partage de mises à jour d’optimisation pertinentes avec un canal Slack configuré.
 
 ## 6-19 Août 2026
 

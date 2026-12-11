@@ -1,22 +1,15 @@
 ---
 source-git-commit: 2f4ef1c6f44d602bfe365a52eb692fe7faa7f05f
 workflow-type: tm+mt
-source-wordcount: '175'
-ht-degree: 100%
-
+source-wordcount: '174'
+ht-degree: 0%
 ---
 # Licence MIT
 
-© Copyright 2025 Adobe. All rights reserved.
+© Copyright 2025 Adobe. Tous droits réservés.
 
-Cette licence accorde gratuitement l’autorisation à toute personne qui obtient une copie de ce logiciel et des fichiers de documentation associés (le « Logiciel ») de disposer du Logiciel sans restriction. Cela inclut, mais sans s’y limiter, les droits d’utilisation, de copie, d’édition, de fusion, de publication, de distribution, de sous-licence et/ou de vente de copies du Logiciel. Cette autorisation est également accordée aux personnes à qui le Logiciel est fourni, sous réserve des conditions suivantes :
+Cette licence autorise, gratuitement, toute personne qui obtient une copie de ce logiciel et des fichiers de documentation associés (le « Logiciel ») à traiter le Logiciel sans restriction. Cette licence inclut, sans s’y limiter, les droits d’utilisation, de copie, de modification, de fusion, de publication, de distribution, de cession sous-licence et/ou de vente de copies du Logiciel. Et, pour permettre aux personnes auxquelles le Logiciel est fourni de le faire, sous réserve des conditions suivantes :
 
-La note sur les droits d’auteur ci-dessus et cet avis d’autorisation doivent être inclus dans toutes les copies ou parties substantielles du logiciel.
+La notification de copyright ci-dessus et cette notification d’autorisation doivent être incluses dans toutes les copies ou parties substantielles du Logiciel.
 
-THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+LE LOGICIEL EST FOURNI « EN L’ÉTAT », SANS GARANTIE D’AUCUNE SORTE, EXPRESSE OU IMPLICITE, Y COMPRIS MAIS SANS S’Y LIMITER LES GARANTIES DE QUALITÉ MARCHANDE, D’ADÉQUATION À UN USAGE PARTICULIER ET DE NON-VIOLATION DES DROITS D’AUTEUR. EN AUCUN CAS, LES AUTEURS OU LES TITULAIRES DU DROIT D’AUTEUR (COPYRIGHT) NE PEUVENT ÊTRE TENUS RESPONSABLES DES RÉCLAMATIONS, DOMMAGES OU AUTRES RESPONSABILITÉS, QU’IL S’AGISSE D’UNE ACTION FONDÉE SUR LA RESPONSABILITÉ CONTRACTUELLE, DÉLICTUELLE OU AUTREMENT, QUI DÉCOULERAIENT DU LOGICIEL, DE L’UTILISATION DU LOGICIEL OU D’AUTRES INTERVENTIONS DANS LE LOGICIEL.
